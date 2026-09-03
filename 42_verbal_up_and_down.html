@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오르락내리락 | OM 즉석 과제 연습</title>
+<style>
+:root{
+  --navy:#1b3a6b; --blue:#2f6fed; --gold:#e8a923; --bg:#f4f6fb;
+  --card:#ffffff; --ink:#1f2430; --muted:#5b6472; --line:#e3e8f2;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:linear-gradient(180deg,#eef2fb 0%, #f6f8fc 260px, var(--bg) 260px);
+  color:var(--ink); line-height:1.65;
+}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.header{
+  background:linear-gradient(135deg,var(--navy),#274d8f);
+  color:#fff; border-radius:18px; padding:26px 28px; box-shadow:0 10px 30px rgba(27,58,107,.25);
+}
+.badge{
+  display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+  padding:4px 12px; border-radius:999px; font-size:13px; letter-spacing:.3px; margin-bottom:12px;
+}
+.header h1{margin:4px 0 2px; font-size:28px; line-height:1.3}
+.header .en{margin:0; font-size:15px; color:#dbe6ff; font-style:italic}
+.source{margin-top:12px; font-size:13px; color:#c9d8f7}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
+  margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.05);
+}
+.card h2{
+  font-size:16px; margin:0 0 14px; color:var(--navy); display:flex; align-items:center; gap:8px;
+}
+.card h2::before{content:""; width:6px;height:20px;background:var(--gold); border-radius:3px;display:inline-block}
+.part-title{
+  display:inline-block; background:var(--navy); color:#fff; font-size:13px; padding:3px 12px;
+  border-radius:8px; margin:18px 0 10px;
+}
+ol.rules{padding-left:22px; margin:0}
+ol.rules>li{margin-bottom:12px; padding-left:4px}
+ul.plain{padding-left:20px;margin:0}
+ul.plain>li{margin-bottom:8px}
+.example-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;
+}
+@media (max-width:600px){.example-box{grid-template-columns:1fr}}
+.ex-col h3{font-size:14px;margin:0 0 8px;color:var(--muted);font-weight:700}
+.ex-col.common h3{color:#8a6d00}
+.ex-col.creative h3{color:#1a7a4c}
+.ex-col ul{margin:0;padding-left:18px}
+.ex-col.common{background:#fff9e8;border:1px solid #f1e2a8;border-radius:12px;padding:14px 16px 12px}
+.ex-col.creative{background:#eefaf3;border:1px solid #bfe9d1;border-radius:12px;padding:14px 16px 12px}
+.lists{display:flex; flex-wrap:wrap; gap:14px; margin-top:4px}
+.list-block{background:#f1f5ff;border:1px solid #d7e2fb;border-radius:12px;padding:12px 16px;flex:1;min-width:180px}
+.list-block h4{margin:0 0 8px;font-size:13px;color:var(--blue)}
+.list-block ul{margin:0;padding-left:18px}
+.mat-note{font-size:13px;color:var(--muted);margin:6px 0 10px;font-style:italic}
+.note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
+.footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
+.type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="badge">Odyssey of the Mind · 즉석 과제 연습</span>
+    <h1>오르락내리락</h1>
+    <p class="en">It's Very Up and Down</p>
+    <div class="source">언어형 즉석 과제 · 출처: Spontaneous Practice Packet 7</div>
+  </div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><ol class='rules'><li>생각할 시간 1분, 응답할 시간 5분이 주어집니다. 시간이 시작된 뒤 질문할 수 있지만 시간은 계속 흐르며, 어떤 경우에도 서로 대화할 수 없습니다.</li><li>일반적인 응답은 1점, 창의적인 응답은 5점을 받습니다.</li><li>테이블 위에는 35개의 물건과 컨테이너 2개가 있습니다. 응답할 때마다 물건 하나를 컨테이너에 넣습니다.</li><li>크고 정확하게 말하세요. 시간이 시작되면 멈추지 않습니다.</li><li>이미 나온 응답은 반복할 수 없습니다. 원하는 만큼, 원하는 순서로 응답할 수 있지만, 응답할 때마다 물건 하나를 컨테이너에 넣어야 합니다.</li><li>여러분의 문제는 "위" 목록에서 단어 하나, "아래" 목록에서 단어 하나를 골라 어떤 식으로든 연결하는 것입니다. 예를 들어 "엘리베이터와 에스컬레이터를 좋아해요" 또는 "이 엘리베이터 안 온도가 너무 따뜻해요!"라고 말할 수 있습니다.</li></ol></div><div class='card'><h2>제시어 목록</h2><div class='lists'><div class='list-block'><h4>위 (Up)</h4><ul><li>엘리베이터</li><li>비행기</li><li>풍선</li><li>사다리</li><li>공</li></ul></div><div class='list-block'><h4>아래 (Down)</h4><ul><li>태양</li><li>에스컬레이터</li><li>파도</li><li>온도</li><li>폭포</li></ul></div></div></div><div class='card'><h2>응답 예시로 감 잡기</h2><div class='example-box'><div class='ex-col common'><h3>🟡 일반적인 응답 (1점) 예시</h3><ul><li>해와 엘리베이터는 위로 올라가요</li><li>에스컬레이터와 공은 재밌어요</li><li>사다리와 파도가 좋아요</li><li>온도와 엘리베이터는 오르내려요</li></ul></div><div class='ex-col creative'><h3>🟢 창의적인 응답 (5점) 예시</h3><ul><li>사다리를 오르느라 지쳐서 에스컬레이터로 내려갈래요</li><li>해가 질 때까지 밖에서 공놀이를 했어요</li><li>비행기에서 폭포 꼭대기가 보였어요</li><li>온도가 오를수록 풍선이 부풀어 올라요</li><li>그 아이는 회사 사다리를 오르며 유리 엘리베이터를 타고 손을 흔들어요</li><li>이카루스는 태양을 향해 비행기를 몰았어요</li><li>일요일 오후엔 야구(공) 경기를 즐겨봐요</li><li>극단적인 온도는 감정 기복에 엘리베이터가 될 수 있어요</li><li>풍선과 폭포 둘 다 L자가 두 번 들어가요</li><li>엘리베이터와 에스컬레이터는 둘 다 큰 건물에서 볼 수 있어요</li></ul></div></div></div>
+  <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
+</div>
+</body>
+</html>

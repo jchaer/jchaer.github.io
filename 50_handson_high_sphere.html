@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>높이 띄운 공 | OM 즉석 과제 연습</title>
+<style>
+:root{
+  --navy:#1b3a6b; --blue:#2f6fed; --gold:#e8a923; --bg:#f4f6fb;
+  --card:#ffffff; --ink:#1f2430; --muted:#5b6472; --line:#e3e8f2;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:linear-gradient(180deg,#eef2fb 0%, #f6f8fc 260px, var(--bg) 260px);
+  color:var(--ink); line-height:1.65;
+}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.header{
+  background:linear-gradient(135deg,var(--navy),#274d8f);
+  color:#fff; border-radius:18px; padding:26px 28px; box-shadow:0 10px 30px rgba(27,58,107,.25);
+}
+.badge{
+  display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+  padding:4px 12px; border-radius:999px; font-size:13px; letter-spacing:.3px; margin-bottom:12px;
+}
+.header h1{margin:4px 0 2px; font-size:28px; line-height:1.3}
+.header .en{margin:0; font-size:15px; color:#dbe6ff; font-style:italic}
+.source{margin-top:12px; font-size:13px; color:#c9d8f7}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
+  margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.05);
+}
+.card h2{
+  font-size:16px; margin:0 0 14px; color:var(--navy); display:flex; align-items:center; gap:8px;
+}
+.card h2::before{content:""; width:6px;height:20px;background:var(--gold); border-radius:3px;display:inline-block}
+.part-title{
+  display:inline-block; background:var(--navy); color:#fff; font-size:13px; padding:3px 12px;
+  border-radius:8px; margin:18px 0 10px;
+}
+ol.rules{padding-left:22px; margin:0}
+ol.rules>li{margin-bottom:12px; padding-left:4px}
+ul.plain{padding-left:20px;margin:0}
+ul.plain>li{margin-bottom:8px}
+.example-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;
+}
+@media (max-width:600px){.example-box{grid-template-columns:1fr}}
+.ex-col h3{font-size:14px;margin:0 0 8px;color:var(--muted);font-weight:700}
+.ex-col.common h3{color:#8a6d00}
+.ex-col.creative h3{color:#1a7a4c}
+.ex-col ul{margin:0;padding-left:18px}
+.ex-col.common{background:#fff9e8;border:1px solid #f1e2a8;border-radius:12px;padding:14px 16px 12px}
+.ex-col.creative{background:#eefaf3;border:1px solid #bfe9d1;border-radius:12px;padding:14px 16px 12px}
+.lists{display:flex; flex-wrap:wrap; gap:14px; margin-top:4px}
+.list-block{background:#f1f5ff;border:1px solid #d7e2fb;border-radius:12px;padding:12px 16px;flex:1;min-width:180px}
+.list-block h4{margin:0 0 8px;font-size:13px;color:var(--blue)}
+.list-block ul{margin:0;padding-left:18px}
+.mat-note{font-size:13px;color:var(--muted);margin:6px 0 10px;font-style:italic}
+.note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
+.footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
+.type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="badge">Odyssey of the Mind · 즉석 과제 연습</span>
+    <h1>높이 띄운 공</h1>
+    <p class="en">High Sphere</p>
+    <div class="source">실습형 즉석 과제 · 출처: Spontaneous Practice Packet</div>
+  </div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><ol class='rules'><li>해결책을 만들 시간 6분이 주어집니다. 3분, 2분, 1분, 30초 남으면 경고를 받습니다. 언제든 질문하고 서로 대화할 수 있지만 시간은 계속 흐릅니다.</li><li>제공된 재료만 사용해 해결책을 만듭니다. 가위는 해결책의 일부가 될 수 없습니다. 탁구공, 고무공, 골프공을 각각 하나씩 받습니다.</li><li>여러분의 문제는 제공된 재료만으로 공 하나를 최대한 높이 바닥에서 띄워 받치는 것입니다.</li><li>공의 높이는 시간이 끝났을 때 멈춰 있는 위치를 기준으로 측정합니다.</li><li>바닥에는 테이프로 표시된 정사각형이 있습니다. 여러분의 해결책은 그 정사각형 안의 바닥 외에는 아무것도 닿아서는 안 됩니다.</li><li>시간이 끝나기 전에 멈추고 채점을 요청할 수 있지만, 채점을 요청한 뒤에는 해결책을 다시 만질 수 없습니다.</li><li>해결책은 바닥부터 공이 받쳐진 지점의 꼭대기까지 측정합니다. 탁구공을 받치면 1인치당 1점, 고무공은 1인치당 2점, 골프공은 1인치당 3점을 받습니다. 협동 정도에 따라 1~15점, 해결책의 창의성에 따라 1~15점을 받습니다.</li></ol></div><div class='card'><h2>준비 재료</h2><ul class='plain'><li>종이 2장 (8½×11인치)</li><li>접착 우편 라벨 6장</li><li>끈 1가닥 (약 30cm)</li><li>종이접시 1개</li><li>파이프클리너 3개</li><li>플라스틱 컵 3개</li><li>종이클립 4개</li><li>빨대 10개</li><li>이쑤시개 10개</li></ul></div>
+  <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
+</div>
+</body>
+</html>

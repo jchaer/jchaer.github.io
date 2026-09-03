@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>캐릭터 만들어 이야기하기 | OM 즉석 과제 연습</title>
+<style>
+:root{
+  --navy:#1b3a6b; --blue:#2f6fed; --gold:#e8a923; --bg:#f4f6fb;
+  --card:#ffffff; --ink:#1f2430; --muted:#5b6472; --line:#e3e8f2;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:linear-gradient(180deg,#eef2fb 0%, #f6f8fc 260px, var(--bg) 260px);
+  color:var(--ink); line-height:1.65;
+}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.header{
+  background:linear-gradient(135deg,var(--navy),#274d8f);
+  color:#fff; border-radius:18px; padding:26px 28px; box-shadow:0 10px 30px rgba(27,58,107,.25);
+}
+.badge{
+  display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+  padding:4px 12px; border-radius:999px; font-size:13px; letter-spacing:.3px; margin-bottom:12px;
+}
+.header h1{margin:4px 0 2px; font-size:28px; line-height:1.3}
+.header .en{margin:0; font-size:15px; color:#dbe6ff; font-style:italic}
+.source{margin-top:12px; font-size:13px; color:#c9d8f7}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
+  margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.05);
+}
+.card h2{
+  font-size:16px; margin:0 0 14px; color:var(--navy); display:flex; align-items:center; gap:8px;
+}
+.card h2::before{content:""; width:6px;height:20px;background:var(--gold); border-radius:3px;display:inline-block}
+.part-title{
+  display:inline-block; background:var(--navy); color:#fff; font-size:13px; padding:3px 12px;
+  border-radius:8px; margin:18px 0 10px;
+}
+ol.rules{padding-left:22px; margin:0}
+ol.rules>li{margin-bottom:12px; padding-left:4px}
+ul.plain{padding-left:20px;margin:0}
+ul.plain>li{margin-bottom:8px}
+.example-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;
+}
+@media (max-width:600px){.example-box{grid-template-columns:1fr}}
+.ex-col h3{font-size:14px;margin:0 0 8px;color:var(--muted);font-weight:700}
+.ex-col.common h3{color:#8a6d00}
+.ex-col.creative h3{color:#1a7a4c}
+.ex-col ul{margin:0;padding-left:18px}
+.ex-col.common{background:#fff9e8;border:1px solid #f1e2a8;border-radius:12px;padding:14px 16px 12px}
+.ex-col.creative{background:#eefaf3;border:1px solid #bfe9d1;border-radius:12px;padding:14px 16px 12px}
+.lists{display:flex; flex-wrap:wrap; gap:14px; margin-top:4px}
+.list-block{background:#f1f5ff;border:1px solid #d7e2fb;border-radius:12px;padding:12px 16px;flex:1;min-width:180px}
+.list-block h4{margin:0 0 8px;font-size:13px;color:var(--blue)}
+.list-block ul{margin:0;padding-left:18px}
+.mat-note{font-size:13px;color:var(--muted);margin:6px 0 10px;font-style:italic}
+.note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
+.footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
+.type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="badge">Odyssey of the Mind · 즉석 과제 연습</span>
+    <h1>캐릭터 만들어 이야기하기</h1>
+    <p class="en">Character Building</p>
+    <div class="source">언어형/실습형 즉석 과제 (2부) · 출처: 협회 제공 한국어 연습자료</div>
+  </div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><span class='part-title'>1부</span><ol class='rules'><li>1부에서는 문제를 논의하고 해결책을 만들 시간 5분이 주어집니다.</li><li>해결책에 사용할 재료와 이야기 아이디어 목록이 있습니다. 다른 방법은 사용할 수 없으며 가위를 손상시킬 수 없습니다.</li><li>여러분의 문제는 목록에서 이야기 아이디어 하나를 고르고, 재료로 그 이야기의 캐릭터를 만드는 것입니다. 2부에서 이 캐릭터로 이야기를 들려줍니다.</li><li>원하는 만큼 캐릭터를 만들 수 있습니다. 1부가 끝나면 캐릭터들을 테이블 중앙에 놓습니다.</li></ol><span class='part-title'>2부</span><ol class='rules'><li>2부에서는 이야기를 들려줄 시간 5분이 주어집니다.</li><li>각자 카드 3장을 가지고 있습니다. 순서대로 응답한 뒤 카드 한 장을 컨테이너에 넣습니다.</li><li>여러분의 문제는 고른 이야기 아이디어에 따라 이야기를 들려주는 것입니다. 첫 번째 팀원이 캐릭터 하나 이상을 골라 이야기를 시작하고, 다음 팀원이 다른 캐릭터를 골라 이야기를 이어갑니다.</li><li>이야기에서 캐릭터를 사용하는 횟수에는 제한이 없습니다. 응답 전에 캐릭터를 하나 이상 골라야 합니다. 캐릭터는 사람이거나 실존할 필요가 없으며, 어떤 방식으로든 만지거나 가리키거나 언급하면 "선택"한 것으로 인정됩니다.</li></ol></div><div class='card'><h2>준비 재료</h2><ul class='plain'><li>디자인 냅킨 1/4장</li><li>종이접시 3개</li><li>가위 1개</li><li>색마커 4개</li><li>플라스틱 컵 2개</li><li>털실 3가닥</li><li>테이프 약 30cm</li><li>풀</li><li>나무 이쑤시개 10개</li><li>플라스틱 포크 1개</li><li>빨대 3개</li><li>커피필터 1개</li><li>솜공 5개</li><li>아이스크림 막대 2개 (노랑1·빨강1)</li><li>고무줄 4개</li></ul></div><div class='note'>이야기 아이디어: 차 막힘에 갇히다 · 반려동물 쇼핑하기 · 어제로 깨어나기 · 잃어버린 보물 찾기 · 놀이공원에서 길을 잃다</div>
+  <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
+</div>
+</body>
+</html>

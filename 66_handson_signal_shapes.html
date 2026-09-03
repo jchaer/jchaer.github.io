@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신호로 모양 쌓기 | OM 즉석 과제 연습</title>
+<style>
+:root{
+  --navy:#1b3a6b; --blue:#2f6fed; --gold:#e8a923; --bg:#f4f6fb;
+  --card:#ffffff; --ink:#1f2430; --muted:#5b6472; --line:#e3e8f2;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:linear-gradient(180deg,#eef2fb 0%, #f6f8fc 260px, var(--bg) 260px);
+  color:var(--ink); line-height:1.65;
+}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.header{
+  background:linear-gradient(135deg,var(--navy),#274d8f);
+  color:#fff; border-radius:18px; padding:26px 28px; box-shadow:0 10px 30px rgba(27,58,107,.25);
+}
+.badge{
+  display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+  padding:4px 12px; border-radius:999px; font-size:13px; letter-spacing:.3px; margin-bottom:12px;
+}
+.header h1{margin:4px 0 2px; font-size:28px; line-height:1.3}
+.header .en{margin:0; font-size:15px; color:#dbe6ff; font-style:italic}
+.source{margin-top:12px; font-size:13px; color:#c9d8f7}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
+  margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.05);
+}
+.card h2{
+  font-size:16px; margin:0 0 14px; color:var(--navy); display:flex; align-items:center; gap:8px;
+}
+.card h2::before{content:""; width:6px;height:20px;background:var(--gold); border-radius:3px;display:inline-block}
+.part-title{
+  display:inline-block; background:var(--navy); color:#fff; font-size:13px; padding:3px 12px;
+  border-radius:8px; margin:18px 0 10px;
+}
+ol.rules{padding-left:22px; margin:0}
+ol.rules>li{margin-bottom:12px; padding-left:4px}
+ul.plain{padding-left:20px;margin:0}
+ul.plain>li{margin-bottom:8px}
+.example-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;
+}
+@media (max-width:600px){.example-box{grid-template-columns:1fr}}
+.ex-col h3{font-size:14px;margin:0 0 8px;color:var(--muted);font-weight:700}
+.ex-col.common h3{color:#8a6d00}
+.ex-col.creative h3{color:#1a7a4c}
+.ex-col ul{margin:0;padding-left:18px}
+.ex-col.common{background:#fff9e8;border:1px solid #f1e2a8;border-radius:12px;padding:14px 16px 12px}
+.ex-col.creative{background:#eefaf3;border:1px solid #bfe9d1;border-radius:12px;padding:14px 16px 12px}
+.lists{display:flex; flex-wrap:wrap; gap:14px; margin-top:4px}
+.list-block{background:#f1f5ff;border:1px solid #d7e2fb;border-radius:12px;padding:12px 16px;flex:1;min-width:180px}
+.list-block h4{margin:0 0 8px;font-size:13px;color:var(--blue)}
+.list-block ul{margin:0;padding-left:18px}
+.mat-note{font-size:13px;color:var(--muted);margin:6px 0 10px;font-style:italic}
+.note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
+.footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
+.type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="badge">Odyssey of the Mind · 즉석 과제 연습</span>
+    <h1>신호로 모양 쌓기</h1>
+    <p class="en">Signal Shapes</p>
+    <div class="source">실습형 즉석 과제 (2부) · 출처: 9주차 현장즉석과제 연습문제</div>
+  </div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><span class='part-title'>1부</span><ol class='rules'><li>이 문제는 2부로 나뉩니다. 1부에서는 문제를 논의하고 전략을 세울 시간 3분이 주어집니다. 심사위원에게 질문할 수 있지만 시간은 계속 흐릅니다. 2부에서는 해결책을 실행할 시간 5분이 주어지며, 2부에서는 말을 할 수 없습니다. 각 부에서 1분과 30초가 남으면 경고를 받습니다.</li><li>여러분의 문제는 블록으로 주어진 모양을 쌓도록 팀원에게 신호를 보내는 것입니다.</li><li>신호 체계를 만들 재료가 있습니다. 소리를 내거나 몸짓을 하지 않고 이 재료만으로 의사소통할 수 있는 방법을 찾아야 합니다.</li><li>1부에서는 견본 모양이 그려진 연습 카드를 받아 말을 하며 의사소통 방법을 정하고 원하는 만큼 연습할 수 있습니다. 다만 위치를 바꾸거나 재료를 손상시켜서는 안 됩니다.</li><li>1부가 끝나기 전에 신호를 보낼 팀원 2명을 정합니다. 이들은 2부에서 테이핑된 선 뒤에 섭니다. 나머지 팀원은 건축가가 되어 신호에 따라 테이핑된 구역에 블록으로 모양을 쌓습니다.</li></ol><span class='part-title'>2부</span><ol class='rules'><li>1부가 끝나면 블록은 컨테이너로 되돌리고, 신호를 보낼 팀원에게 공식 카드를 전달합니다. 건축가는 자신의 테이블로, 신호를 보내는 팀원은 반대편 테이블 뒤로 이동합니다.</li><li>2부 동안에는 말을 할 수 없습니다. 신호를 보내는 팀원은 재료를 어떤 방식으로든 사용할 수 있지만 소리나 몸짓으로 건축가에게 신호를 줄 수 없습니다. 완성해야 할 모양은 총 5가지입니다.</li><li>시간이 끝나거나 모든 모양을 완성하거나 채점을 요청하면 경쟁이 끝납니다.</li><li>채점: (a) 올바르게 완성한 모양마다 5점 (b) 팀의 협동에 1~15점 (c) 해결책의 창의성에 1~10점.</li></ol></div><div class='card'><h2>준비 재료</h2><div class='mat-note'>신호 전달용 재료 외에, 2인치 정사각 나무 블록이나 장난감 알파벳 블록 등 30개가 담긴 컨테이너가 별도로 준비되어 있습니다.</div><ul class='plain'><li>탁구채 1개</li><li>탁구공 1개</li><li>종 1개</li><li>연필 2개</li><li>플라스틱 컵 1개</li><li>종이접시 1개</li><li>무거운 책 1개</li><li>작은 깃발 1개</li></ul></div>
+  <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
+</div>
+</body>
+</html>

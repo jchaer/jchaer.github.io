@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>창조 스테이션 | OM 즉석 과제 연습</title>
+<style>
+:root{
+  --navy:#1b3a6b; --blue:#2f6fed; --gold:#e8a923; --bg:#f4f6fb;
+  --card:#ffffff; --ink:#1f2430; --muted:#5b6472; --line:#e3e8f2;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:linear-gradient(180deg,#eef2fb 0%, #f6f8fc 260px, var(--bg) 260px);
+  color:var(--ink); line-height:1.65;
+}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.header{
+  background:linear-gradient(135deg,var(--navy),#274d8f);
+  color:#fff; border-radius:18px; padding:26px 28px; box-shadow:0 10px 30px rgba(27,58,107,.25);
+}
+.badge{
+  display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+  padding:4px 12px; border-radius:999px; font-size:13px; letter-spacing:.3px; margin-bottom:12px;
+}
+.header h1{margin:4px 0 2px; font-size:28px; line-height:1.3}
+.header .en{margin:0; font-size:15px; color:#dbe6ff; font-style:italic}
+.source{margin-top:12px; font-size:13px; color:#c9d8f7}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
+  margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.05);
+}
+.card h2{
+  font-size:16px; margin:0 0 14px; color:var(--navy); display:flex; align-items:center; gap:8px;
+}
+.card h2::before{content:""; width:6px;height:20px;background:var(--gold); border-radius:3px;display:inline-block}
+.part-title{
+  display:inline-block; background:var(--navy); color:#fff; font-size:13px; padding:3px 12px;
+  border-radius:8px; margin:18px 0 10px;
+}
+ol.rules{padding-left:22px; margin:0}
+ol.rules>li{margin-bottom:12px; padding-left:4px}
+ul.plain{padding-left:20px;margin:0}
+ul.plain>li{margin-bottom:8px}
+.example-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;
+}
+@media (max-width:600px){.example-box{grid-template-columns:1fr}}
+.ex-col h3{font-size:14px;margin:0 0 8px;color:var(--muted);font-weight:700}
+.ex-col.common h3{color:#8a6d00}
+.ex-col.creative h3{color:#1a7a4c}
+.ex-col ul{margin:0;padding-left:18px}
+.ex-col.common{background:#fff9e8;border:1px solid #f1e2a8;border-radius:12px;padding:14px 16px 12px}
+.ex-col.creative{background:#eefaf3;border:1px solid #bfe9d1;border-radius:12px;padding:14px 16px 12px}
+.lists{display:flex; flex-wrap:wrap; gap:14px; margin-top:4px}
+.list-block{background:#f1f5ff;border:1px solid #d7e2fb;border-radius:12px;padding:12px 16px;flex:1;min-width:180px}
+.list-block h4{margin:0 0 8px;font-size:13px;color:var(--blue)}
+.list-block ul{margin:0;padding-left:18px}
+.mat-note{font-size:13px;color:var(--muted);margin:6px 0 10px;font-style:italic}
+.note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
+.footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
+.type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="badge">Odyssey of the Mind · 즉석 과제 연습</span>
+    <h1>창조 스테이션</h1>
+    <p class="en">Creation Station</p>
+    <div class="source">언어형/실습형 즉석 과제 (2부) · 출처: 협회 제공 한국어 연습자료</div>
+  </div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><span class='part-title'>1부</span><ol class='rules'><li>1부에서는 문제를 논의하고 작업할 시간 5분이 주어집니다.</li><li>서로 다른 재료가 놓인 스테이션 5곳이 있습니다.</li><li>여러분의 문제는 재료를 이용해 작품 6개를 만드는 것입니다. 원하는 방식으로 작업할 수 있습니다.</li><li>1부가 끝나면 만든 작품 6개를 테이블에 놓습니다.</li></ol><span class='part-title'>2부</span><ol class='rules'><li>2부에서는 생각할 시간 1분, 응답할 시간 4분이 주어집니다. 서로 대화할 수 없습니다.</li><li>각자 카드 10장을 가지고 있으며, 순서대로 진행하며 매 응답마다 카드 두 장을 사용해야 합니다. 차례가 되면 응답할 작품 두 개 앞에 카드를 놓습니다.</li><li>여러분의 문제는 작품 중 두 개를 골라 공통점이나 서로 다른 점을 말하는 것입니다. 예를 들어 "둘 다 쓰레기로 만든 것 같아요" 또는 "이게 저것보다 커요"라고 말할 수 있습니다.</li></ol></div><div class='card'><h2>준비 재료</h2><div class='mat-note'>스테이션 1~5에 각각 아래 재료가 놓여 있습니다.</div><ul class='plain'><li>[1번] 알루미늄 호일 약 60cm 1장, 빨대 3개, 플라스틱 컵 1개, 고무줄 4개, 접착라벨 4장, 검정 마커</li><li>[2번] 색도화지 2장, 종이클립 3개, 면봉 5개, 접착라벨 4장</li><li>[3번] 뭉툭한 연필 2개, 종이접시 1개, 우편라벨 4장, 바인더클립 3개, 빨간 마커</li><li>[4번] 종이접시 2개, 접착라벨 4장, 종이클립 6개, 끈 약 30cm 4가닥</li><li>[5번] 알루미늄 호일 약 60cm 1장, 면봉 3개, 끈 약 30cm 6가닥, 접착라벨 4장, 파란 마커</li></ul></div>
+  <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오머와 새시 새스콰치 | OM 즉석 과제 연습</title>
+<style>
+:root{
+  --navy:#1b3a6b; --blue:#2f6fed; --gold:#e8a923; --bg:#f4f6fb;
+  --card:#ffffff; --ink:#1f2430; --muted:#5b6472; --line:#e3e8f2;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:linear-gradient(180deg,#eef2fb 0%, #f6f8fc 260px, var(--bg) 260px);
+  color:var(--ink); line-height:1.65;
+}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.header{
+  background:linear-gradient(135deg,var(--navy),#274d8f);
+  color:#fff; border-radius:18px; padding:26px 28px; box-shadow:0 10px 30px rgba(27,58,107,.25);
+}
+.badge{
+  display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+  padding:4px 12px; border-radius:999px; font-size:13px; letter-spacing:.3px; margin-bottom:12px;
+}
+.header h1{margin:4px 0 2px; font-size:28px; line-height:1.3}
+.header .en{margin:0; font-size:15px; color:#dbe6ff; font-style:italic}
+.source{margin-top:12px; font-size:13px; color:#c9d8f7}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
+  margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.05);
+}
+.card h2{
+  font-size:16px; margin:0 0 14px; color:var(--navy); display:flex; align-items:center; gap:8px;
+}
+.card h2::before{content:""; width:6px;height:20px;background:var(--gold); border-radius:3px;display:inline-block}
+.part-title{
+  display:inline-block; background:var(--navy); color:#fff; font-size:13px; padding:3px 12px;
+  border-radius:8px; margin:18px 0 10px;
+}
+ol.rules{padding-left:22px; margin:0}
+ol.rules>li{margin-bottom:12px; padding-left:4px}
+ul.plain{padding-left:20px;margin:0}
+ul.plain>li{margin-bottom:8px}
+.example-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;
+}
+@media (max-width:600px){.example-box{grid-template-columns:1fr}}
+.ex-col h3{font-size:14px;margin:0 0 8px;color:var(--muted);font-weight:700}
+.ex-col.common h3{color:#8a6d00}
+.ex-col.creative h3{color:#1a7a4c}
+.ex-col ul{margin:0;padding-left:18px}
+.ex-col.common{background:#fff9e8;border:1px solid #f1e2a8;border-radius:12px;padding:14px 16px 12px}
+.ex-col.creative{background:#eefaf3;border:1px solid #bfe9d1;border-radius:12px;padding:14px 16px 12px}
+.lists{display:flex; flex-wrap:wrap; gap:14px; margin-top:4px}
+.list-block{background:#f1f5ff;border:1px solid #d7e2fb;border-radius:12px;padding:12px 16px;flex:1;min-width:180px}
+.list-block h4{margin:0 0 8px;font-size:13px;color:var(--blue)}
+.list-block ul{margin:0;padding-left:18px}
+.mat-note{font-size:13px;color:var(--muted);margin:6px 0 10px;font-style:italic}
+.note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
+.footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
+.type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="badge">Odyssey of the Mind · 즉석 과제 연습</span>
+    <h1>오머와 새시 새스콰치</h1>
+    <p class="en">OMER and the Sassy Sasquatch</p>
+    <div class="source">언어형 즉석 과제 · 출처: Spontaneous Practice Packet 8</div>
+  </div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><ol class='rules'><li>생각할 시간 1분, 응답할 시간 5분이 주어집니다. 시간이 시작된 뒤 질문할 수 있지만 시간은 계속 흐르며, 어떤 경우에도 서로 대화할 수 없습니다.</li><li>일반적인 응답은 1점, 창의적인 응답은 5점을 받습니다.</li><li>테이블 위에는 35개의 물건과 컨테이너 2개가 있습니다. 응답할 때마다 물건 하나를 컨테이너에 넣습니다.</li><li>크고 정확하게 말하세요. 시간이 시작되면 멈추지 않습니다.</li><li>이미 나온 응답은 반복할 수 없습니다. 원하는 만큼, 원하는 순서로 응답할 수 있지만, 응답할 때마다 물건 하나를 컨테이너에 넣어야 합니다.</li><li>숲속을 하이킹하던 오머(OMER)가 새로운 친구들을 만났습니다. 여러분의 문제는 오머와 친구들이 어디로 가는지 또는 무엇을 하고 있는지 말하는 것입니다. 예를 들어 "파티에 가는 중이에요" 또는 "마스코트 술래잡기를 하고 있어요"라고 말할 수 있습니다. (드레스와 하이힐을 신은 새스콰치, 헤드폰을 쓴 달팽이, 명상하는 나무늘보, 명품 가방을 든 새스콰치와 함께 있는 오머의 삽화가 제시됩니다.)</li></ol></div><div class='card'><h2>응답 예시로 감 잡기</h2><div class='example-box'><div class='ex-col common'><h3>🟡 일반적인 응답 (1점) 예시</h3><ul><li>코스튬 파티에 가는 길이에요</li><li>신발이 안 어울려요</li><li>숲속에 있어요</li><li>숲속 친구들이에요</li><li>오머가 작별인사를 하고 있어요</li><li>달팽이가 헤드폰을 쓰고 있어요</li></ul></div><div class='ex-col creative'><h3>🟢 창의적인 응답 (5점) 예시</h3><ul><li>뒤꿈치를 부딪히며 "집만 한 곳이 없어"라고 외칠 준비를 해요</li><li>새스콰치가 "포즈를 취해봐!"라고 말해요</li><li>나무늘보가 즉석과제 전 명상 수련 중이에요</li><li>다 같이 OM팀을 결성하려고 해요</li><li>오머가 숲속 곰을 쫓으려고 몸을 크게 부풀리고 있어요</li><li>새스콰치가 워킹 연습 중이고 오머가 응원하고 있어요</li><li>새스콰치가 소품이 잔뜩 든 가방을 들고 대회장에 가요</li><li>달팽이가 길을 잘못 든 것 같아요</li><li>새스콰치가 정글의 여왕이에요</li></ul></div></div></div>
+  <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
+</div>
+</body>
+</html>
