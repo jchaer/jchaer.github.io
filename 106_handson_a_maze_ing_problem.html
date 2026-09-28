@@ -61,6 +61,10 @@ ul.plain>li{margin-bottom:8px}
 .note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
 .footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
 .type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+figure{margin:14px 0 0}
+figure svg{width:100%;height:auto;display:block}
+figcaption{margin-top:8px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.diagram-intro{font-size:13.5px;color:var(--muted);margin:0 0 14px}
 </style>
 </head>
 <body>
@@ -71,7 +75,56 @@ ul.plain>li{margin-bottom:8px}
     <p class="en">An A-Maze-ing Problem</p>
     <div class="source">실습형 즉석 과제 (2부) · 출처: NEPA Odyssey of the Mind 연습문제 아카이브 (해외 지역대회 기출)</div>
   </div>
-  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><span class='part-title'>1부 (설계, 5분)</span><ol class='rules'><li>이 문제는 2부로 나뉩니다. 1부에서는 문제를 논의하고 전략을 세울 시간 5분이 주어집니다. 심사위원에게 질문할 수 있지만 시간은 계속 흐릅니다.</li><li>팀에서 한 명은 '길잡이'로, 다른 한 명(또는 그 이상)은 '탐험가'가 됩니다. 탐험가는 안대를 쓰고 마스킹테이프로 표시된 미로 안에서 여러 물건을 찾아 바구니에 담아야 합니다.</li><li>길잡이는 탐험가를 만지거나 소리를 내어 말로 지시할 수 없습니다. 1부에서는 몸을 건드리지 않고도 탐험가에게 방향을 전달할 수 있는 나만의 신호 체계(비언어적 의사소통 방법)를 고안하고 연습해야 합니다.</li></ol><span class='part-title'>2부 (실행, 5분)</span><ol class='rules'><li>탐험가는 안대를 쓰고 미로의 출발점에 섭니다. 길잡이는 1부에서 고안한 신호만을 사용하여 탐험가가 미로를 따라 이동하며 물건을 찾아 바구니에 담도록 안내합니다.</li><li>탐험가는 길잡이를 만지거나 말을 할 수 없으며, 길잡이 역시 탐험가의 몸에 손을 대거나 말을 할 수 없습니다. 테이프로 표시된 미로 경계를 벗어나면 안 됩니다.</li><li>시간이 끝나거나 모든 물건을 바구니에 담으면 미션이 종료됩니다.</li><li>채점: (a) 바구니에 담긴 물건 1개당 5점 (b) 미로를 완주하는 데 걸린 시간이 1~2분이면 10점, 3~4분이면 7점, 5분이면 5점 (c) 신호 체계의 창의성에 1~10점 (d) 팀의 협동에 1~10점을 받습니다.</li></ol></div><div class='card'><h2>준비 재료</h2><ul class='plain'><li>안대 1개</li><li>마스킹테이프 (미로 경계 표시용)</li><li>바구니 1개</li><li>연필·탁구공·자 등 미로 안에 놓을 다양한 물건 5~6개</li></ul></div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><span class='part-title'>1부 (설계, 5분)</span><ol class='rules'><li>이 문제는 2부로 나뉩니다. 1부에서는 문제를 논의하고 전략을 세울 시간 5분이 주어집니다. 심사위원에게 질문할 수 있지만 시간은 계속 흐릅니다.</li><li>팀에서 한 명은 '길잡이'로, 다른 한 명(또는 그 이상)은 '탐험가'가 됩니다. 탐험가는 안대를 쓰고 마스킹테이프로 표시된 미로 안에서 여러 물건을 찾아 바구니에 담아야 합니다.</li><li>길잡이는 탐험가를 만지거나 소리를 내어 말로 지시할 수 없습니다. 1부에서는 몸을 건드리지 않고도 탐험가에게 방향을 전달할 수 있는 나만의 신호 체계(비언어적 의사소통 방법)를 고안하고 연습해야 합니다.</li></ol><span class='part-title'>2부 (실행, 5분)</span><ol class='rules'><li>탐험가는 안대를 쓰고 미로의 출발점에 섭니다. 길잡이는 1부에서 고안한 신호만을 사용하여 탐험가가 미로를 따라 이동하며 물건을 찾아 바구니에 담도록 안내합니다.</li><li>탐험가는 길잡이를 만지거나 말을 할 수 없으며, 길잡이 역시 탐험가의 몸에 손을 대거나 말을 할 수 없습니다. 테이프로 표시된 미로 경계를 벗어나면 안 됩니다.</li><li>시간이 끝나거나 모든 물건을 바구니에 담으면 미션이 종료됩니다.</li><li>채점: (a) 바구니에 담긴 물건 1개당 5점 (b) 미로를 완주하는 데 걸린 시간이 1~2분이면 10점, 3~4분이면 7점, 5분이면 5점 (c) 신호 체계의 창의성에 1~10점 (d) 팀의 협동에 1~10점을 받습니다.</li></ol></div><div class='card'><h2>준비 재료</h2><ul class='plain'><li>안대 1개</li><li>마스킹테이프 (미로 경계 표시용)</li><li>바구니 1개</li><li>연필·탁구공·자 등 미로 안에 놓을 다양한 물건 5~6개</li></ul></div><div class="card">
+<h2>추천 해결 방법</h2>
+<p class="diagram-intro">규칙상 길잡이는 탐험가를 <b>만질 수 없고</b>, <b>말로</b> 지시할 수도 없습니다. 몸짓·소품·리듬 등 "말이 아닌" 방식이면 되므로, 박수·손뼉 리듬으로 방향과 걸음 수를 전달하는 신호 체계를 추천합니다. (대회 규정집에 "소리 자체" 금지 조항이 있는지는 현장에서 심사위원에게 반드시 재확인하세요.)</p>
+
+<span class="part-title">추천 신호 체계 — 위치·횟수 박수 코드</span>
+<figure>
+<svg viewBox="0 0 560 300" role="img" aria-label="안대를 쓴 탐험가가 테이프로 표시된 미로 안에 서 있고, 길잡이는 미로 경계 바깥에서 탐험가의 왼쪽·오른쪽·정면 위치로 이동하며 박수를 쳐 방향을 알려준다.">
+<rect x="60" y="60" width="440" height="180" fill="none" stroke="var(--navy)" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="280" y="48" text-anchor="middle" font-size="11" fill="var(--muted)">마스킹테이프 미로 경계</text>
+<circle cx="280" cy="150" r="16" fill="#fff" stroke="var(--navy)" stroke-width="2.5"/>
+<text x="280" y="155" text-anchor="middle" font-size="14" fill="var(--navy)">👤</text>
+<text x="280" y="185" text-anchor="middle" font-size="11" fill="var(--ink)">탐험가 (안대)</text>
+<circle cx="150" cy="150" r="7" fill="var(--gold)"/>
+<circle cx="410" cy="150" r="7" fill="var(--gold)"/>
+<circle cx="280" cy="90" r="7" fill="var(--gold)"/>
+<text x="150" y="130" text-anchor="middle" font-size="10.5" fill="var(--ink)">물건 A</text>
+<text x="410" y="130" text-anchor="middle" font-size="10.5" fill="var(--ink)">물건 B</text>
+<text x="280" y="75" text-anchor="middle" font-size="10.5" fill="var(--ink)">물건 C</text>
+<circle cx="30" cy="150" r="14" fill="#fff" stroke="var(--blue)" stroke-width="2.5"/>
+<text x="30" y="155" text-anchor="middle" font-size="13" fill="var(--blue)">🙌</text>
+<text x="30" y="180" text-anchor="middle" font-size="10.5" fill="var(--ink)">길잡이</text>
+<path d="M 48 150 L 68 150" stroke="var(--blue)" stroke-width="1.5" stroke-dasharray="2 4" marker-end="url(#arrowM)"/>
+<defs><marker id="arrowM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--blue)"/></marker></defs>
+</svg>
+<figcaption>길잡이는 경계 바로 바깥에서 탐험가와 가까운 쪽(왼쪽·오른쪽·정면)으로 옮겨 다니며 박수를 칩니다. 소리가 나는 방향으로 몇 걸음 가면 되는지 감을 잡을 수 있어, 손을 대지 않고도 방향을 전달할 수 있습니다.</figcaption>
+</figure>
+
+<span class="part-title">신호 코드 예시</span>
+<ul class="plain">
+<li><b>박수 1번</b>: 소리가 난 방향으로 한 걸음 이동</li>
+<li><b>박수 2번 연속</b>: 그 방향으로 두 걸음 이동</li>
+<li><b>빠르게 연타</b>: 바로 앞에 물건이 있으니 손을 뻗어 확인</li>
+<li><b>긴 박수 1번 + 정지</b>: 이동 멈추고 대기 (경계에 가까워졌을 때 경고용)</li>
+<li><b>양쪽에서 동시에 박수</b>: 정면으로 직진</li>
+</ul>
+
+<span class="part-title">다른 대안 체계</span>
+<ul class="plain">
+<li><b>도구 소리형</b>: 손뼉 대신 서로 다른 음높이의 소품(종·딱따기 등이 허용된다면)을 방향마다 다르게 배치해 소리 종류로 방향을 구분. 방향별 소리가 뚜렷이 달라 헷갈림이 적습니다.</li>
+<li><b>발 구르기형</b>: 손이 아닌 발 구르기 횟수·위치로 신호를 보내는 방법. 길잡이가 두 손으로 다른 활동(물건 확인 등)을 병행해야 할 때 유리합니다.</li>
+</ul>
+
+<span class="part-title">1부 연습 순서 (5분 목표)</span>
+<ol class="rules">
+<li><b>0:00–1:00</b> 팀원 중 탐험가·길잡이 역할 정하고 신호 후보 3~4가지 논의</li>
+<li><b>1:00–2:30</b> 신호 체계 하나로 확정하고 "몇 걸음 = 몇 번" 규칙을 문서화</li>
+<li><b>2:30–4:30</b> 안대를 쓰고 연습 미로에서 실제로 신호로 이동해보며 오류 수정</li>
+<li><b>4:30–5:00</b> 최종 신호 체계 리허설 한 번 더</li>
+</ol>
+</div>
   <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
 </div>
 </body>

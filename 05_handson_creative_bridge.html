@@ -61,6 +61,10 @@ ul.plain>li{margin-bottom:8px}
 .note{margin-top:14px;font-size:13px;color:var(--muted);background:#f4f6fb;border-left:3px solid var(--gold);padding:10px 14px;border-radius:8px}
 .footer{margin-top:28px;text-align:center;font-size:12px;color:#98a1b3}
 .type-pill{display:inline-block;font-size:12px;background:#fff;color:var(--navy);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+figure{margin:14px 0 0}
+figure svg{width:100%;height:auto;display:block}
+figcaption{margin-top:8px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.diagram-intro{font-size:13.5px;color:var(--muted);margin:0 0 14px}
 </style>
 </head>
 <body>
@@ -71,7 +75,49 @@ ul.plain>li{margin-bottom:8px}
     <p class="en">Creative Bridge</p>
     <div class="source">실습형 즉석 과제 · 출처: 연습 패킷 (Packet 2)</div>
   </div>
-  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><ol class='rules'><li>문제를 논의하고 해결책을 만들 시간이 6분 주어집니다. 2분, 1분, 30초가 남으면 경고를 받습니다. 심사위원에게 질문할 수 있지만 시간은 계속 흐릅니다.</li><li>여러분의 문제는 이 두 테이블 사이에 최대한 많은 다리를 놓는 것입니다.</li><li>테이블은 여러 개의 채점 구역으로 나뉘어 있습니다. 점수는 다리를 시작하고 끝내는 구역에 따라 결정됩니다.</li><li>다리를 만들 때는 이 재료만 사용합니다. 다른 것은 사용할 수 없으며, 노란 라벨이 붙은 물건은 손상시킬 수 없습니다.</li><li>다리는 두 테이블의 윗면에만 닿아야 채점 대상이 됩니다. 다리끼리는 서로 닿으면 안 됩니다.</li><li>시간이 끝나거나 채점을 요청하면 종료됩니다.</li><li>채점 방법: (a) 각 다리는 양쪽 테이블에서 닿은 가장 높은 채점 구역의 점수를 받습니다. (b) 해결책의 창의성에 따라 1~15점을 받습니다. (c) 팀워크에 따라 1~10점을 받습니다.</li></ol></div><div class='card'><h2>준비 재료</h2><div class='mat-note'>* 노란 라벨 표시 (손상 금지)</div><ul class='plain'><li>연필 3자루*</li><li>자 1개 (약 30cm)*</li><li>종이클립 8개</li><li>고무줄 8개</li><li>실 4가닥 (약 15cm)</li><li>찰흙 약 60g</li><li>빨대 8개</li><li>종이 2장 (A4 크기)</li><li>스티로폼 컵 2개</li><li>페인터스 테이프 약 20cm</li><li>이쑤시개 40개</li></ul></div>
+  <div class='card'><h2>심사위원이 읽어주는 문제 내용</h2><ol class='rules'><li>문제를 논의하고 해결책을 만들 시간이 6분 주어집니다. 2분, 1분, 30초가 남으면 경고를 받습니다. 심사위원에게 질문할 수 있지만 시간은 계속 흐릅니다.</li><li>여러분의 문제는 이 두 테이블 사이에 최대한 많은 다리를 놓는 것입니다.</li><li>테이블은 여러 개의 채점 구역으로 나뉘어 있습니다. 점수는 다리를 시작하고 끝내는 구역에 따라 결정됩니다.</li><li>다리를 만들 때는 이 재료만 사용합니다. 다른 것은 사용할 수 없으며, 노란 라벨이 붙은 물건은 손상시킬 수 없습니다.</li><li>다리는 두 테이블의 윗면에만 닿아야 채점 대상이 됩니다. 다리끼리는 서로 닿으면 안 됩니다.</li><li>시간이 끝나거나 채점을 요청하면 종료됩니다.</li><li>채점 방법: (a) 각 다리는 양쪽 테이블에서 닿은 가장 높은 채점 구역의 점수를 받습니다. (b) 해결책의 창의성에 따라 1~15점을 받습니다. (c) 팀워크에 따라 1~10점을 받습니다.</li></ol></div><div class='card'><h2>준비 재료</h2><div class='mat-note'>* 노란 라벨 표시 (손상 금지)</div><ul class='plain'><li>연필 3자루*</li><li>자 1개 (약 30cm)*</li><li>종이클립 8개</li><li>고무줄 8개</li><li>실 4가닥 (약 15cm)</li><li>찰흙 약 60g</li><li>빨대 8개</li><li>종이 2장 (A4 크기)</li><li>스티로폼 컵 2개</li><li>페인터스 테이프 약 20cm</li><li>이쑤시개 40개</li></ul></div><div class="card">
+<h2>추천 해결 방법</h2>
+<p class="diagram-intro">다리는 두 테이블 <b>윗면에만</b> 닿아야 채점되고, 다리끼리 서로 닿아도 안 됩니다. 여러 개를 동시에 놓아 여러 구역에서 각각 점수를 받는 것이 유리하므로, 재료를 아껴 쓰는 가벼운 빨대 트러스 다리를 여러 개 만드는 방법을 추천합니다.</p>
+
+<span class="part-title">추천 구조 — 빨대 트러스 + 연필 보강 다리</span>
+<figure>
+<svg viewBox="0 0 560 260" role="img" aria-label="왼쪽 테이블과 오른쪽 테이블 사이에 빨대를 삼각형으로 엮어 만든 트러스 다리가 놓여 있고, 다리 양 끝은 스티로폼 컵 받침 위에 얹혀 테이블 윗면에만 닿는다. 다리 위쪽에는 연필이 보강재로 덧대어 있다.">
+<rect x="20" y="150" width="140" height="90" fill="#fff" stroke="var(--navy)" stroke-width="2.5"/>
+<text x="90" y="200" text-anchor="middle" font-size="11" fill="var(--ink)">테이블 A</text>
+<rect x="400" y="150" width="140" height="90" fill="#fff" stroke="var(--navy)" stroke-width="2.5"/>
+<text x="470" y="200" text-anchor="middle" font-size="11" fill="var(--ink)">테이블 B</text>
+<rect x="140" y="135" width="26" height="16" rx="3" fill="var(--gold)" stroke="var(--navy)" stroke-width="1.5"/>
+<rect x="394" y="135" width="26" height="16" rx="3" fill="var(--gold)" stroke="var(--navy)" stroke-width="1.5"/>
+<text x="153" y="128" text-anchor="middle" font-size="9.5" fill="var(--muted)">스티로폼 컵 받침</text>
+<line x1="153" y1="135" x2="407" y2="135" stroke="var(--blue)" stroke-width="4"/>
+<line x1="153" y1="135" x2="230" y2="105" stroke="var(--blue)" stroke-width="2.5"/>
+<line x1="230" y1="105" x2="300" y2="135" stroke="var(--blue)" stroke-width="2.5"/>
+<line x1="300" y1="135" x2="370" y2="105" stroke="var(--blue)" stroke-width="2.5"/>
+<line x1="370" y1="105" x2="407" y2="135" stroke="var(--blue)" stroke-width="2.5"/>
+<text x="280" y="90" text-anchor="middle" font-size="10.5" fill="var(--ink)">빨대 삼각 트러스 (고무줄로 결속)</text>
+<line x1="160" y1="128" x2="400" y2="128" stroke="var(--navy)" stroke-width="3"/>
+<text x="280" y="118" text-anchor="middle" font-size="9.5" fill="var(--muted)">연필 1~2자루로 위쪽 보강</text>
+<text x="280" y="245" text-anchor="middle" font-size="10.5" fill="var(--muted)">※ 다리는 테이블 윗면에만 닿게, 옆면·다리끼리 접촉 금지</text>
+</svg>
+<figcaption>빨대를 삼각형(트러스) 패턴으로 엮어 고무줄과 종이클립으로 이음매를 고정하면 낱개 빨대보다 훨씬 잘 휘지 않는 가벼운 다리가 됩니다. 다리 양 끝은 스티로폼 컵을 살짝 눌러 만든 받침 위에 얹어 테이블 옆면이 아닌 윗면에만 닿도록 합니다. 트러스 위쪽 면에 연필 1~2자루를 나란히 덧대 테이프로 고정하면 처짐을 크게 줄일 수 있습니다.</figcaption>
+</figure>
+
+<span class="part-title">다른 대안 구조</span>
+<ul class="plain">
+<li><b>실 현수교형</b>: 연필 2개를 양쪽 테이블에 짧게 걸쳐 놓고 그 사이를 실로 여러 겹 엮어 당기는 현수교 방식. 재료를 가장 적게 쓰지만 처짐이 커서 짧은 거리에만 적합합니다.</li>
+<li><b>이쑤시개 격자형</b>: 이쑤시개 40개를 찰흙 관절로 이어 붙여 촘촘한 격자 트러스를 만드는 방법. 가장 가볍고 여러 개를 동시에 만들 수 있어 점수 구역을 여러 곳 노릴 때 유리하지만 조립 시간이 오래 걸립니다.</li>
+<li><b>다리 여러 개 분산형</b>: 재료를 3등분해 짧고 가벼운 다리 2~3개를 각각 다른 고득점 구역에 놓는 방법. 다리 하나가 무너져도 나머지에서 점수를 확보할 수 있어 안전합니다.</li>
+</ul>
+
+<span class="part-title">조립 순서 (6분 목표)</span>
+<ol class="rules">
+<li><b>0:00–1:00</b> 두 테이블의 채점 구역을 확인하고 다리를 놓을 지점(들) 정하기</li>
+<li><b>1:00–3:00</b> 빨대를 삼각 트러스로 엮어 고무줄·종이클립으로 결속, 다리 본체 완성</li>
+<li><b>3:00–4:00</b> 스티로폼 컵 받침을 양 끝에 만들고 연필로 위쪽 보강</li>
+<li><b>4:00–5:00</b> 실제로 테이블 사이에 걸쳐보고 처짐·접촉 여부 확인, 필요하면 남은 이쑤시개·찰흙으로 보강</li>
+<li><b>5:00–6:00</b> 여유 재료로 추가 다리 시도 또는 최종 점검</li>
+</ol>
+</div>
   <div class="footer">2027 세계 창의력 올림피아드 준비 · 즉석 과제 연습 자료 (한국어 번역)</div>
 </div>
 </body>
