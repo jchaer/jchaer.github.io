@@ -1,7 +1,7 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // 누구나 보고 추가할 수 있음. 수정·삭제는 Firebase 콘솔에서 관리자만 가능.
+    // 누구나 보고, 추가하고, 삭제할 수 있음. 수정은 불가. 썸네일과 큰 사진은 항상 함께 추가·삭제.
     match /photos/{id} {
       allow read: if true;
       allow create: if request.resource.data.keys().hasOnly(['pid', 'at', 'thumb'])
@@ -12,6 +12,7 @@ service cloud.firestore {
         && request.resource.data.thumb.size() < 40000
         && request.resource.data.thumb[0:23] == 'data:image/jpeg;base64,'
         && existsAfter(/databases/$(database)/documents/full/$(id));
+      allow delete: if !existsAfter(/databases/$(database)/documents/full/$(id));
     }
     match /full/{id} {
       allow get: if true;
@@ -20,6 +21,7 @@ service cloud.firestore {
         && request.resource.data.data.size() < 900000
         && request.resource.data.data[0:23] == 'data:image/jpeg;base64,'
         && existsAfter(/databases/$(database)/documents/photos/$(id));
+      allow delete: if !existsAfter(/databases/$(database)/documents/photos/$(id));
     }
   }
 }
