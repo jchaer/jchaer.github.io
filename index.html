@@ -179,6 +179,12 @@ document.querySelectorAll('#rec input[type=date]').forEach(function(el){
 
 /* 공용 사진 저장소: Firebase 프로젝트 ID를 넣으면 켜집니다. 보안 규칙은 firestore.rules */
 var PHOTO_PROJECT='lucky-vicky-bb02a';
+/* 미리 등록한 사진 (photos 폴더). 문제별 첫 사진이 대표 썸네일 */
+var FIXED=[
+  {pid:'70',src:'photos/70-1.jpg',thumb:'photos/70-1-thumb.jpg',date:'11월 29일'},
+  {pid:'91',src:'photos/91-1.jpg',thumb:'photos/91-1-thumb.jpg',date:'10월 18일'},
+  {pid:'91',src:'photos/91-2.jpg',thumb:'photos/91-2-thumb.jpg',date:'10월 18일'}
+];
 (function(){
   var host='https://firestore.googleapis.com';
   var root='projects/'+PHOTO_PROJECT+'/databases/(default)/documents', api=host+'/v1/'+root;
@@ -197,24 +203,27 @@ var PHOTO_PROJECT='lucky-vicky-bb02a';
     })}
     return page().then(function(){
       list.sort(function(a,b){return Date.parse(b.at)-Date.parse(a.at)});
-      photos={}; list.forEach(function(p){(photos[p.pid]=photos[p.pid]||[]).push(p)});
+      draw(list);
+    });
+  }
+  function draw(list){
+      photos={}; FIXED.concat(list).forEach(function(p){(photos[p.pid]=photos[p.pid]||[]).push(p)});
       Object.keys(cells).forEach(function(pid){
         var td=cells[pid], old=td.querySelector('.th'), ps=photos[pid]; if(old)old.remove(); if(!ps)return;
         var b=document.createElement('button'), i=document.createElement('img'), n=document.createElement('span');
         b.type='button'; b.className='th'; i.src=ps[0].thumb; i.alt=pid+'번 구조물 사진'; n.textContent=ps.length+'장';
         b.append(i,n); b.onclick=function(){show(pid,0);viewer.showModal()}; td.prepend(b);
       });
-    });
   }
   function show(pid,k){
     var ps=photos[pid], p=ps[k], img=viewer.querySelector('img'), cap=viewer.querySelector('p'), a=viewer.querySelector('[data-a=save]');
     cur={pid:pid,k:k}; img.src=p.thumb; img.alt=pid+'번 구조물 사진 '+(k+1); a.removeAttribute('href');
-    var t=(k+1)+' / '+ps.length+' · '+new Date(p.at).toLocaleDateString('ko-KR')+' 올림';
+    var t=(k+1)+' / '+ps.length+' · '+(p.date?p.date+' 진행':new Date(p.at).toLocaleDateString('ko-KR')+' 올림');
     cap.textContent=t+' · 불러오는 중…';
     viewer.querySelector('[data-a=prev]').hidden=viewer.querySelector('[data-a=next]').hidden=ps.length<2;
-    (p.full?Promise.resolve(p.full):call(api+'/full/'+p.id).then(function(d){return p.full=d.fields.data.stringValue})).then(function(d){
+    (p.src?Promise.resolve(p.src):p.full?Promise.resolve(p.full):call(api+'/full/'+p.id).then(function(d){return p.full=d.fields.data.stringValue})).then(function(d){
       if(cur.pid!==pid||cur.k!==k)return;
-      if(d.indexOf(HEAD)!==0)throw 0;
+      if(!p.src&&d.indexOf(HEAD)!==0)throw 0;
       img.src=d; a.href=d; a.download='OM_'+pid+'_'+(k+1)+'.jpg'; cap.textContent=t;
     }).catch(function(){if(cur.pid===pid&&cur.k===k)cap.textContent=t+' · 큰 사진을 불러오지 못했습니다.'});
   }
@@ -268,6 +277,7 @@ var PHOTO_PROJECT='lucky-vicky-bb02a';
     };
     tr.appendChild(td); cells[pid]=td;
   });
+  draw([]);
   if(!PHOTO_PROJECT)say('사진 저장소가 아직 연결되지 않았습니다. 연결되면 사진을 올릴 수 있습니다.');
   else load().catch(function(){say('사진을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.')});
 })();
