@@ -45,6 +45,7 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 #viewer{border:0;border-radius:12px;padding:14px;max-width:94vw;box-sizing:border-box;text-align:center}
 #viewer::backdrop{background:rgba(15,22,40,.75)}
 #viewer img{display:block;max-width:100%;max-height:72vh;min-width:200px;margin:0 auto 10px}
+.acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 #viewer .del{color:#b3261e}
 #viewer p{margin:0 0 10px;font-size:13px;color:#5b6472}
 .desc{font-size:13.5px;color:#5b6472;margin:8px 0 0}
@@ -102,7 +103,7 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 </table>
 </div>
 
-<p class="legend">올린 사진은 이 주소를 아는 누구나 볼 수 있습니다. 얼굴이나 이름이 나오지 않게 구조물 위주로 올려 주세요. 사진을 누르면 누구나 삭제할 수 있고, 삭제한 사진은 되돌릴 수 없습니다.</p>
+<p class="legend">올린 사진은 이 주소를 아는 누구나 볼 수 있습니다. 얼굴이나 이름이 나오지 않게 구조물 위주로 올려 주세요. 썸네일을 누르면 누구나 대표 사진을 바꾸거나 사진을 삭제할 수 있고, 삭제한 사진은 되돌릴 수 없습니다.</p>
 
 <dialog id="notice" aria-labelledby="noticeT"><h2 id="noticeT">올린 사진은 전체 공개됩니다</h2>
 <p>누구나 볼 수 있으니 얼굴이나 이름이 나오지 않는 사진을 골라 주세요.</p>
@@ -111,11 +112,13 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 <input type="file" id="files" accept="image/*" multiple hidden>
 
 <dialog id="viewer" aria-label="사진 크게 보기"><img alt=""><p></p>
+<div class="acts">
 <button type="button" class="btn" data-a="prev">이전</button>
 <button type="button" class="btn" data-a="next">다음</button>
+<button type="button" class="btn" data-a="cover"></button>
 <a class="btn" data-a="save">사진 저장</a>
 <button type="button" class="btn del" data-a="del">삭제</button>
-<button type="button" class="btn" data-a="close">닫기</button></dialog>
+<button type="button" class="btn" data-a="close">닫기</button></div></dialog>
 
 <h2>Ⅰ. 실습형(Hands-On) 즉석 과제</h2>
 <ul>
@@ -210,17 +213,17 @@ document.querySelectorAll('#rec input[type=date]').forEach(function(el){
 
 /* 공용 사진 저장소: Firebase 프로젝트 ID를 넣으면 켜집니다. 보안 규칙은 firestore.rules */
 var PHOTO_PROJECT='lucky-vicky-bb02a';
-/* 미리 등록한 사진 (photos 폴더). 문제별 첫 사진이 대표 썸네일 */
+/* 미리 등록한 사진 (photos 폴더). 대표를 따로 지정하지 않으면 문제별 첫 사진이 썸네일 */
 var FIXED=[
-  {pid:'70',src:'photos/70-1.jpg',thumb:'photos/70-1-thumb.jpg',date:'2026년 11월 29일'},
-  {pid:'91',src:'photos/91-1.jpg',thumb:'photos/91-1-thumb.jpg',date:'2026년 10월 18일'},
-  {pid:'91',src:'photos/91-2.jpg',thumb:'photos/91-2-thumb.jpg',date:'2026년 10월 18일'}
+  {id:'fixed-70-1',pid:'70',src:'photos/70-1.jpg',thumb:'photos/70-1-thumb.jpg',date:'2026년 11월 29일'},
+  {id:'fixed-91-1',pid:'91',src:'photos/91-1.jpg',thumb:'photos/91-1-thumb.jpg',date:'2026년 10월 18일'},
+  {id:'fixed-91-2',pid:'91',src:'photos/91-2.jpg',thumb:'photos/91-2-thumb.jpg',date:'2026년 10월 18일'}
 ];
 (function(){
   var host='https://firestore.googleapis.com';
   var root='projects/'+PHOTO_PROJECT+'/databases/(default)/documents', api=host+'/v1/'+root;
   var HEAD='data:image/jpeg;base64,', msg=document.getElementById('phMsg'), viewer=document.getElementById('viewer');
-  var cells={}, photos={}, cur=null;
+  var cells={}, photos={}, covers={}, cur=null;
   function say(t){msg.textContent=t}
   function call(url,opt){return fetch(url,opt).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
   function load(){
@@ -232,7 +235,10 @@ var FIXED=[
       });
       if(d.nextPageToken)return page(d.nextPageToken);
     })}
-    return page().then(function(){
+    var cov=call(api+'/covers?pageSize=300').then(function(d){
+      var c={}; (d.documents||[]).forEach(function(x){c[x.name.split('/').pop()]=x.fields.photo.stringValue}); covers=c;
+    }).catch(function(){});
+    return Promise.all([page(),cov]).then(function(){
       list.sort(function(a,b){return Date.parse(b.at)-Date.parse(a.at)});
       draw(list);
     });
@@ -241,6 +247,7 @@ var FIXED=[
       photos={}; FIXED.concat(list).forEach(function(p){(photos[p.pid]=photos[p.pid]||[]).push(p)});
       Object.keys(cells).forEach(function(pid){
         var td=cells[pid], old=td.querySelector('.th'), ps=photos[pid]; if(old)old.remove(); if(!ps)return;
+        var c=ps.findIndex(function(p){return p.id===covers[pid]}); if(c>0)ps.unshift(ps.splice(c,1)[0]);
         var b=document.createElement('button'), i=document.createElement('img'), n=document.createElement('span');
         b.type='button'; b.className='th'; i.src=ps[0].thumb; i.alt=pid+'번 구조물 사진'; n.textContent=ps.length+'장';
         b.append(i,n); b.onclick=function(){show(pid,0);viewer.showModal()}; td.prepend(b);
@@ -248,7 +255,8 @@ var FIXED=[
   }
   function show(pid,k){
     var ps=photos[pid], p=ps[k], img=viewer.querySelector('img'), cap=viewer.querySelector('p'), a=viewer.querySelector('[data-a=save]');
-    cur={pid:pid,k:k}; viewer.querySelector('[data-a=del]').hidden=!!p.src; img.src=p.thumb; img.alt=pid+'번 구조물 사진 '+(k+1); a.removeAttribute('href');
+    cur={pid:pid,k:k}; viewer.querySelector('[data-a=del]').hidden=!!p.src;
+    var cb=viewer.querySelector('[data-a=cover]'); cb.disabled=k===0; cb.textContent=k===0?'현재 대표 사진':'대표 사진으로 지정'; img.src=p.thumb; img.alt=pid+'번 구조물 사진 '+(k+1); a.removeAttribute('href');
     var t=(k+1)+' / '+ps.length+' · '+(p.date?p.date+' 진행':new Date(p.at).toLocaleDateString('ko-KR')+' 올림');
     cap.textContent=t+' · 불러오는 중…';
     viewer.querySelector('[data-a=prev]').hidden=viewer.querySelector('[data-a=next]').hidden=ps.length<2;
@@ -261,10 +269,17 @@ var FIXED=[
   viewer.onclick=function(e){
     var act=e.target===viewer?'close':e.target.dataset.a;
     if(act==='close')viewer.close();
+    if(act==='cover')cover(cur.pid,photos[cur.pid][cur.k],e.target);
     if(act==='del')del(photos[cur.pid][cur.k],e.target);
     if(act==='prev'||act==='next'){var n=photos[cur.pid].length; show(cur.pid,(cur.k+(act==='next'?1:n-1))%n)}
   };
   function commit(writes){return call(api+':commit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:writes})})}
+  function cover(pid,p,btn){
+    btn.disabled=true;
+    commit([{update:{name:root+'/covers/'+pid,fields:{photo:{stringValue:p.id}}}}]).then(function(){
+      return load().catch(function(){}).then(function(){if(viewer.open&&cur.pid===pid)show(pid,0); say(pid+'번 대표 사진을 바꿨습니다.')});
+    },function(){btn.disabled=false; viewer.querySelector('p').textContent='대표 사진으로 지정하지 못했습니다. 잠시 뒤 다시 시도해 주세요.'});
+  }
   function del(p,btn){
     if(!confirm('이 사진을 삭제할까요? 모두에게서 사라지고 되돌릴 수 없습니다.'))return;
     btn.disabled=true;

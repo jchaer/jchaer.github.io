@@ -23,5 +23,13 @@ service cloud.firestore {
         && existsAfter(/databases/$(database)/documents/photos/$(id));
       allow delete: if !existsAfter(/databases/$(database)/documents/photos/$(id));
     }
+    // 문제별 대표 사진 지정 (누구나 변경 가능)
+    match /covers/{pid} {
+      allow read: if true;
+      allow create, update: if pid.matches('^[0-9]{1,3}$')
+        && request.resource.data.keys().hasOnly(['photo'])
+        && request.resource.data.photo is string
+        && request.resource.data.photo.size() < 65;
+    }
   }
 }
