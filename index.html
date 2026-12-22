@@ -18,7 +18,6 @@ table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
 th,td{border:1px solid #e3e8f2;padding:9px 11px;text-align:left;vertical-align:top}
 th{background:#eef2fb;color:#1b3a6b;font-size:13px;white-space:nowrap}
 td.nw{white-space:nowrap;color:#5b6472}
-td.mk{text-align:center;color:#1b3a6b;font-weight:700}
 #rec td:nth-child(2){min-width:170px}
 #rec td:nth-child(5){min-width:220px;color:#5b6472}
 input[type=date]{font:inherit;font-size:16px;width:150px;box-sizing:border-box;padding:5px 6px;border:1px solid #c9d3e6;border-radius:6px;background:#fff;color:#1f2430}
@@ -37,6 +36,12 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 #viewer p{margin:0 0 10px;font-size:13px;color:#5b6472}
 .desc{font-size:13.5px;color:#5b6472;margin:8px 0 0}
 .legend{font-size:12px;color:#6b7484;margin:8px 0 0;line-height:1.6}
+@media (max-width:600px){
+#rec th,#rec td{padding:8px 6px}
+#rec td:nth-child(2){min-width:104px}
+#rec td.ph{width:80px}
+#rec input[type=date]{width:134px}
+}
 </style></head>
 <body><div class="wrap">
 <h1>🦝 2027 세계 창의력 올림피아드 준비<br>즉석 과제(Spontaneous) 연습 자료 모음 (한국어)</h1>
@@ -46,29 +51,29 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 <p class="desc">아직 진행하지 않은 실습형 중 재료 목록이 있는 문제입니다. <b>자주 나온 유형 순 → 재료가 명확한 순</b>으로 정렬했습니다. 맨 앞 칸에 진행 날짜를 넣으면 자동 저장됩니다.</p>
 <div class="sched-wrap">
 <table id="rec">
-<tr><th>진행 날짜</th><th>문제</th><th>유형 (문제 수)</th><th>재료</th><th>준비 재료</th><th>사진</th></tr>
-<tr><td><input type="date" data-id="107" aria-label="107번 진행 날짜"></td><td><a href="107_handson_marble_free_square.html">107. 유리구슬 없는 사각형 (Marble-Free Square)</a></td><td class="nw">물체 옮기기 (10)</td><td class="mk">◎</td><td>발사나무 막대 1, 밴드에이드 2, 종이클립 1, 유리구슬 6 (채점 기준은 팀이 정함)</td></tr>
-<tr><td><input type="date" data-id="65" aria-label="65번 진행 날짜"></td><td><a href="65_handson_cleaning_up.html">65. 청소하기 (Cleaning Up)</a></td><td class="nw">물체 옮기기 (10)</td><td class="mk">◎</td><td>자, 실 3, 호일, 플라스틱 막대 4, 종이클립 15, 고무줄 5, 점토 2 등 12종 + 물품 20개, 양동이 3</td></tr>
-<tr><td><input type="date" data-id="40" aria-label="40번 진행 날짜"></td><td><a href="40_handson_sorting_it_out.html">40. 정리 정돈 (Sorting it Out)</a></td><td class="nw">물체 옮기기 (10)</td><td class="mk">○</td><td>끈 3, 자, 연필 4, 빨대 4, 국자 2, 집게 1 등 15종 / 분류할 물건 5종류의 수량은 직접 정해야 함</td></tr>
-<tr><td><input type="date" data-id="50" aria-label="50번 진행 날짜"></td><td><a href="50_handson_high_sphere.html">50. 높이 띄운 공 (High Sphere)</a></td><td class="nw">높이·무게 구조물 (9)</td><td class="mk">◎</td><td>종이 2, 라벨 6, 끈 1, 종이접시 1, 파이프클리너 3, 컵 3, 종이클립 4, 빨대 10, 이쑤시개 10 + 공 3종</td></tr>
-<tr><td><input type="date" data-id="68" aria-label="68번 진행 날짜"></td><td><a href="68_handson_weight_bearing.html">68. 무게를 지탱하라 (Weight Bearing)</a></td><td class="nw">높이·무게 구조물 (9)</td><td class="mk">◎</td><td>빨대 4, 스펀지볼 20, 빵끈 4, 이쑤시개 4, 우편라벨 4 + 종이접시, 하드스틱 30</td></tr>
-<tr><td><input type="date" data-id="67" aria-label="67번 진행 날짜"></td><td><a href="67_handson_over_the_bridge.html">67. 다리 위의 건축물 (Over the Bridge)</a></td><td class="nw">높이·무게 구조물 (9)</td><td class="mk">◎</td><td>파이프클리너 5, 고무줄 6, 연필 6, 점토 3, 호일 3, 이쑤시개 20 등 10종 + 받침 다리 3종(규격 명시)</td></tr>
-<tr><td><input type="date" data-id="15" aria-label="15번 진행 날짜"></td><td><a href="15_handson_balancing_act.html">15. 균형 잡기 (Balancing Act)</a></td><td class="nw">다리 놓기 (7)</td><td class="mk">◎</td><td>테이프 2, 냅킨 2, 고무줄 3, 면봉 5, 빨대 2, 이쑤시개 10 등 13종 + 블록 2, 채점용 물건 6종</td></tr>
-<tr><td><input type="date" data-id="16" aria-label="16번 진행 날짜"></td><td><a href="16_handson_merrily_we_roll_along.html">16. 즐겁게 굴러가요 (Merrily We Roll Along)</a></td><td class="nw">다리 놓기 (7)</td><td class="mk">◎</td><td>테이프 2, 라벨 4, 고무줄 3, 종이클립 10, 면봉 10, 빨대 2 등 14종 + 탁구공 6, 골프공 5, 상자 2</td></tr>
-<tr><td><input type="date" data-id="109" aria-label="109번 진행 날짜"></td><td><a href="109_handson_bridge_building.html">109. 다리 만들기 (Bridge Building)</a></td><td class="nw">다리 놓기 (7)</td><td class="mk">○</td><td>아이스크림 막대 10, 파이프클리너 3, 점토 1, 빨래집게 3, 테이프 30cm / 장난감 자동차 규격은 없음</td></tr>
-<tr><td><input type="date" data-id="69" aria-label="69번 진행 날짜"></td><td><a href="69_handson_install_a_cable_car.html">69. 케이블카를 설치하라 (Install a Cable Car)</a></td><td class="nw">다리 놓기 (7)</td><td class="mk">○</td><td>빨대 2, 종이가방 1, 호일 1, 종이클립 4, A4 2, 실 50cm, 고무밴드 3, 라벨 6 / 지지대 규격은 없음</td></tr>
-<tr><td><input type="date" data-id="6" aria-label="6번 진행 날짜"></td><td><a href="06_handson_hit_the_bucket.html">6. 양동이 맞추기 (Hit the Bucket)</a></td><td class="nw">던지기·발사 (6)</td><td class="mk">◎</td><td>끈 2, A4 1, 나무 정육면체 2, 빨대 3, 파이프클리너 2, 구슬 3, 종이클립 6, 와셔 4, 위플볼 1 + 양동이</td></tr>
-<tr><td><input type="date" data-id="108" aria-label="108번 진행 날짜"></td><td><a href="108_handson_hoops.html">108. 손 없이 골 넣기 (Hoops)</a></td><td class="nw">던지기·발사 (6)</td><td class="mk">◎</td><td>야드자 1, 플라스틱 통 1, 나무토막 1, 고무줄 10, 테이프 30cm, 끈 30cm, 농구 골대·공 (시간·채점 기준은 팀이 정함)</td></tr>
-<tr><td><input type="date" data-id="99" aria-label="99번 진행 날짜"></td><td><a href="99_handson_stop_me_if_you_can.html">99. 할 수 있으면 멈춰요 (Stop Me If You Can)</a></td><td class="nw">던지기·발사 (6)</td><td class="mk">○</td><td>주걱 1, 종이접시 2, 연필 4, 고무줄 8, 골프클럽 1, 종이컵 2 등 12종 / 공의 종류·개수는 없음</td></tr>
-<tr><td><input type="date" data-id="90" aria-label="90번 진행 날짜"></td><td><a href="90_handson_move_the_egg.html">90. 계란을 이동시켜라 (Move the Egg)</a></td><td class="nw">굴리기·이동 장치 (5)</td><td class="mk">◎</td><td>종이백 1, 둥근 의자 1, 수저 4, 빨대 20, A4 5, 고무줄 4, 라벨 10, 테이프, 마커, 가위 + 날달걀</td></tr>
-<tr><td><input type="date" data-id="106" aria-label="106번 진행 날짜"></td><td><a href="106_handson_a_maze_ing_problem.html">106. 미로 안내하기 (An A-Maze-ing Problem)</a></td><td class="nw">신호 전달 (2)</td><td class="mk">○</td><td>안대 1, 마스킹테이프, 바구니 1 / 미로에 놓을 물건 5~6개는 직접 골라야 함</td></tr>
-<tr><td><input type="date" data-id="89" aria-label="89번 진행 날짜"></td><td><a href="89_handson_catch_the_mouse.html">89. 쥐를 잡아라 (Catch the Mouse)</a></td><td class="nw">기타 (1)</td><td class="mk">◎</td><td>종이가방 1, 종이접시 3, 종이클립 5, 라벨 4, 고무밴드 2, 종이컵 4, 파이프클리너 6, 100원 동전 6 + 장난감 쥐</td></tr>
+<tr><th>진행 날짜</th><th>문제</th><th>사진</th><th>유형 (문제 수)</th><th>준비 재료</th></tr>
+<tr><td><input type="date" data-id="107" aria-label="107번 진행 날짜"></td><td><a href="107_handson_marble_free_square.html">107. 유리구슬 없는 사각형 (Marble-Free Square)</a></td><td class="nw">물체 옮기기 (10)</td><td>발사나무 막대 1, 밴드에이드 2, 종이클립 1, 유리구슬 6 (채점 기준은 팀이 정함)</td></tr>
+<tr><td><input type="date" data-id="65" aria-label="65번 진행 날짜"></td><td><a href="65_handson_cleaning_up.html">65. 청소하기 (Cleaning Up)</a></td><td class="nw">물체 옮기기 (10)</td><td>자, 실 3, 호일, 플라스틱 막대 4, 종이클립 15, 고무줄 5, 점토 2 등 12종 + 물품 20개, 양동이 3</td></tr>
+<tr><td><input type="date" data-id="40" aria-label="40번 진행 날짜"></td><td><a href="40_handson_sorting_it_out.html">40. 정리 정돈 (Sorting it Out)</a></td><td class="nw">물체 옮기기 (10)</td><td>끈 3, 자, 연필 4, 빨대 4, 국자 2, 집게 1 등 15종 / 분류할 물건 5종류의 수량은 직접 정해야 함</td></tr>
+<tr><td><input type="date" data-id="50" aria-label="50번 진행 날짜"></td><td><a href="50_handson_high_sphere.html">50. 높이 띄운 공 (High Sphere)</a></td><td class="nw">높이·무게 구조물 (9)</td><td>종이 2, 라벨 6, 끈 1, 종이접시 1, 파이프클리너 3, 컵 3, 종이클립 4, 빨대 10, 이쑤시개 10 + 공 3종</td></tr>
+<tr><td><input type="date" data-id="68" aria-label="68번 진행 날짜"></td><td><a href="68_handson_weight_bearing.html">68. 무게를 지탱하라 (Weight Bearing)</a></td><td class="nw">높이·무게 구조물 (9)</td><td>빨대 4, 스펀지볼 20, 빵끈 4, 이쑤시개 4, 우편라벨 4 + 종이접시, 하드스틱 30</td></tr>
+<tr><td><input type="date" data-id="67" aria-label="67번 진행 날짜"></td><td><a href="67_handson_over_the_bridge.html">67. 다리 위의 건축물 (Over the Bridge)</a></td><td class="nw">높이·무게 구조물 (9)</td><td>파이프클리너 5, 고무줄 6, 연필 6, 점토 3, 호일 3, 이쑤시개 20 등 10종 + 받침 다리 3종(규격 명시)</td></tr>
+<tr><td><input type="date" data-id="15" aria-label="15번 진행 날짜"></td><td><a href="15_handson_balancing_act.html">15. 균형 잡기 (Balancing Act)</a></td><td class="nw">다리 놓기 (7)</td><td>테이프 2, 냅킨 2, 고무줄 3, 면봉 5, 빨대 2, 이쑤시개 10 등 13종 + 블록 2, 채점용 물건 6종</td></tr>
+<tr><td><input type="date" data-id="16" aria-label="16번 진행 날짜"></td><td><a href="16_handson_merrily_we_roll_along.html">16. 즐겁게 굴러가요 (Merrily We Roll Along)</a></td><td class="nw">다리 놓기 (7)</td><td>테이프 2, 라벨 4, 고무줄 3, 종이클립 10, 면봉 10, 빨대 2 등 14종 + 탁구공 6, 골프공 5, 상자 2</td></tr>
+<tr><td><input type="date" data-id="109" aria-label="109번 진행 날짜"></td><td><a href="109_handson_bridge_building.html">109. 다리 만들기 (Bridge Building)</a></td><td class="nw">다리 놓기 (7)</td><td>아이스크림 막대 10, 파이프클리너 3, 점토 1, 빨래집게 3, 테이프 30cm / 장난감 자동차 규격은 없음</td></tr>
+<tr><td><input type="date" data-id="69" aria-label="69번 진행 날짜"></td><td><a href="69_handson_install_a_cable_car.html">69. 케이블카를 설치하라 (Install a Cable Car)</a></td><td class="nw">다리 놓기 (7)</td><td>빨대 2, 종이가방 1, 호일 1, 종이클립 4, A4 2, 실 50cm, 고무밴드 3, 라벨 6 / 지지대 규격은 없음</td></tr>
+<tr><td><input type="date" data-id="6" aria-label="6번 진행 날짜"></td><td><a href="06_handson_hit_the_bucket.html">6. 양동이 맞추기 (Hit the Bucket)</a></td><td class="nw">던지기·발사 (6)</td><td>끈 2, A4 1, 나무 정육면체 2, 빨대 3, 파이프클리너 2, 구슬 3, 종이클립 6, 와셔 4, 위플볼 1 + 양동이</td></tr>
+<tr><td><input type="date" data-id="108" aria-label="108번 진행 날짜"></td><td><a href="108_handson_hoops.html">108. 손 없이 골 넣기 (Hoops)</a></td><td class="nw">던지기·발사 (6)</td><td>야드자 1, 플라스틱 통 1, 나무토막 1, 고무줄 10, 테이프 30cm, 끈 30cm, 농구 골대·공 (시간·채점 기준은 팀이 정함)</td></tr>
+<tr><td><input type="date" data-id="99" aria-label="99번 진행 날짜"></td><td><a href="99_handson_stop_me_if_you_can.html">99. 할 수 있으면 멈춰요 (Stop Me If You Can)</a></td><td class="nw">던지기·발사 (6)</td><td>주걱 1, 종이접시 2, 연필 4, 고무줄 8, 골프클럽 1, 종이컵 2 등 12종 / 공의 종류·개수는 없음</td></tr>
+<tr><td><input type="date" data-id="90" aria-label="90번 진행 날짜"></td><td><a href="90_handson_move_the_egg.html">90. 계란을 이동시켜라 (Move the Egg)</a></td><td class="nw">굴리기·이동 장치 (5)</td><td>종이백 1, 둥근 의자 1, 수저 4, 빨대 20, A4 5, 고무줄 4, 라벨 10, 테이프, 마커, 가위 + 날달걀</td></tr>
+<tr><td><input type="date" data-id="106" aria-label="106번 진행 날짜"></td><td><a href="106_handson_a_maze_ing_problem.html">106. 미로 안내하기 (An A-Maze-ing Problem)</a></td><td class="nw">신호 전달 (2)</td><td>안대 1, 마스킹테이프, 바구니 1 / 미로에 놓을 물건 5~6개는 직접 골라야 함</td></tr>
+<tr><td><input type="date" data-id="89" aria-label="89번 진행 날짜"></td><td><a href="89_handson_catch_the_mouse.html">89. 쥐를 잡아라 (Catch the Mouse)</a></td><td class="nw">기타 (1)</td><td>종이가방 1, 종이접시 3, 종이클립 5, 라벨 4, 고무밴드 2, 종이컵 4, 파이프클리너 6, 100원 동전 6 + 장난감 쥐</td></tr>
 </table>
 </div>
-<p class="legend">유형 옆 숫자 = 이 사이트의 실습형 42개 중 같은 유형의 문제 수입니다. 공식 출제 통계는 공개된 것을 찾지 못해 이 수를 기준으로 삼았습니다. · ◎ 재료와 수량이 명시됨 · ○ 일부는 직접 정해야 함<br>날짜는 입력한 기기의 브라우저에만 저장되며, 다른 기기에는 보이지 않습니다. 사진은 모두에게 보입니다.</p>
+<p class="legend">유형 옆 숫자 = 이 사이트의 실습형 42개 중 같은 유형의 문제 수입니다. 공식 출제 통계는 공개된 것을 찾지 못해 이 수를 기준으로 삼았습니다.<br>날짜는 입력한 기기의 브라우저에만 저장되며, 다른 기기에는 보이지 않습니다. 사진은 모두에게 보입니다.</p>
 
 <h2>📅 연습 일정표 (실제 진행 4회차)</h2>
-<p class="desc">맨 오른쪽 <b>+ 사진</b>으로 최종 구조물 사진을 올리면 모두가 함께 볼 수 있습니다. 썸네일을 누르면 그 문제의 사진을 모두 넘겨 볼 수 있습니다.</p>
+<p class="desc">문제 옆 <b>+ 사진</b>으로 최종 구조물 사진을 올리면 모두가 함께 볼 수 있습니다. 썸네일을 누르면 그 문제의 사진을 모두 넘겨 볼 수 있습니다.</p>
 <p class="desc" id="phMsg" role="status"></p>
 <div class="sched-wrap">
 <table id="done">
@@ -275,7 +280,7 @@ var FIXED=[
       inp.disabled=true; td.lastChild.classList.add('off');
       add(pid,f).then(function(){inp.disabled=false;td.lastChild.classList.remove('off')});
     };
-    tr.appendChild(td); cells[pid]=td;
+    a.parentNode.after(td); cells[pid]=td;
   });
   draw([]);
   if(!PHOTO_PROJECT)say('사진 저장소가 아직 연결되지 않았습니다. 연결되면 사진을 올릴 수 있습니다.');
