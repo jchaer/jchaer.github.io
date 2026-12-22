@@ -22,22 +22,19 @@ td.mk{text-align:center;color:#1b3a6b;font-weight:700}
 #rec td:nth-child(2){min-width:170px}
 #rec td:nth-child(5){min-width:220px;color:#5b6472}
 input[type=date]{font:inherit;font-size:16px;width:150px;box-sizing:border-box;padding:5px 6px;border:1px solid #c9d3e6;border-radius:6px;background:#fff;color:#1f2430}
-.photos{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.photos .th{padding:0;border:1px solid #c9d3e6;border-radius:6px;background:#fff;cursor:pointer;line-height:0}
-.photos .th img{width:64px;height:64px;object-fit:cover;border-radius:5px}
-.btn{display:inline-block;font:inherit;font-size:13px;padding:6px 11px;border:1px solid #c9d3e6;border-radius:6px;background:#fff;color:#274d8f;cursor:pointer}
+td.ph{white-space:nowrap;text-align:center;width:96px}
+.th{position:relative;display:block;margin:0 auto 6px;padding:0;border:1px solid #c9d3e6;border-radius:8px;background:#fff;cursor:pointer;line-height:0}
+.th img{width:76px;height:76px;object-fit:cover;border-radius:7px}
+.th span{position:absolute;right:4px;bottom:4px;padding:2px 6px;border-radius:9px;background:rgba(15,22,40,.78);color:#fff;font-size:11px;line-height:1.3}
+.btn{position:relative;display:inline-block;font:inherit;font-size:13px;padding:6px 11px;border:1px solid #c9d3e6;border-radius:6px;background:#fff;color:#274d8f;cursor:pointer}
 .btn:hover{background:#eef2fb}
 .btn:focus-within,.btn:focus-visible,.th:focus-visible{outline:2px solid #2f6fed;outline-offset:1px}
 .btn input{position:absolute;opacity:0;width:1px;height:1px}
-.photos .btn{align-self:center;position:relative}
-.keep{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
-.keep .btn{position:relative}
-#keepMsg{font-size:13px;color:#5b6472}
-#viewer{border:0;border-radius:12px;padding:14px;max-width:94vw;box-sizing:border-box}
+.btn.off{opacity:.55;cursor:default}
+#viewer{border:0;border-radius:12px;padding:14px;max-width:94vw;box-sizing:border-box;text-align:center}
 #viewer::backdrop{background:rgba(15,22,40,.75)}
-#viewer img{display:block;max-width:100%;max-height:75vh;margin:0 auto 12px}
-#viewer .keep{justify-content:center;margin:0}
-#viewer .del{color:#b3261e}
+#viewer img{display:block;max-width:100%;max-height:72vh;min-width:200px;margin:0 auto 10px}
+#viewer p{margin:0 0 10px;font-size:13px;color:#5b6472}
 .desc{font-size:13.5px;color:#5b6472;margin:8px 0 0}
 .legend{font-size:12px;color:#6b7484;margin:8px 0 0;line-height:1.6}
 </style></head>
@@ -49,7 +46,7 @@ input[type=date]{font:inherit;font-size:16px;width:150px;box-sizing:border-box;p
 <p class="desc">아직 진행하지 않은 실습형 중 재료 목록이 있는 문제입니다. <b>자주 나온 유형 순 → 재료가 명확한 순</b>으로 정렬했습니다. 맨 앞 칸에 진행 날짜를 넣으면 자동 저장됩니다.</p>
 <div class="sched-wrap">
 <table id="rec">
-<tr><th>진행 날짜</th><th>문제</th><th>유형 (문제 수)</th><th>재료</th><th>준비 재료</th></tr>
+<tr><th>진행 날짜</th><th>문제</th><th>유형 (문제 수)</th><th>재료</th><th>준비 재료</th><th>사진</th></tr>
 <tr><td><input type="date" data-id="107" aria-label="107번 진행 날짜"></td><td><a href="107_handson_marble_free_square.html">107. 유리구슬 없는 사각형 (Marble-Free Square)</a></td><td class="nw">물체 옮기기 (10)</td><td class="mk">◎</td><td>발사나무 막대 1, 밴드에이드 2, 종이클립 1, 유리구슬 6 (채점 기준은 팀이 정함)</td></tr>
 <tr><td><input type="date" data-id="65" aria-label="65번 진행 날짜"></td><td><a href="65_handson_cleaning_up.html">65. 청소하기 (Cleaning Up)</a></td><td class="nw">물체 옮기기 (10)</td><td class="mk">◎</td><td>자, 실 3, 호일, 플라스틱 막대 4, 종이클립 15, 고무줄 5, 점토 2 등 12종 + 물품 20개, 양동이 3</td></tr>
 <tr><td><input type="date" data-id="40" aria-label="40번 진행 날짜"></td><td><a href="40_handson_sorting_it_out.html">40. 정리 정돈 (Sorting it Out)</a></td><td class="nw">물체 옮기기 (10)</td><td class="mk">○</td><td>끈 3, 자, 연필 4, 빨대 4, 국자 2, 집게 1 등 15종 / 분류할 물건 5종류의 수량은 직접 정해야 함</td></tr>
@@ -68,13 +65,14 @@ input[type=date]{font:inherit;font-size:16px;width:150px;box-sizing:border-box;p
 <tr><td><input type="date" data-id="89" aria-label="89번 진행 날짜"></td><td><a href="89_handson_catch_the_mouse.html">89. 쥐를 잡아라 (Catch the Mouse)</a></td><td class="nw">기타 (1)</td><td class="mk">◎</td><td>종이가방 1, 종이접시 3, 종이클립 5, 라벨 4, 고무밴드 2, 종이컵 4, 파이프클리너 6, 100원 동전 6 + 장난감 쥐</td></tr>
 </table>
 </div>
-<p class="legend">유형 옆 숫자 = 이 사이트의 실습형 42개 중 같은 유형의 문제 수입니다. 공식 출제 통계는 공개된 것을 찾지 못해 이 수를 기준으로 삼았습니다. · ◎ 재료와 수량이 명시됨 · ○ 일부는 직접 정해야 함<br>날짜는 이 기기의 브라우저에만 저장됩니다. 일정표 아래에서 백업할 수 있습니다.</p>
+<p class="legend">유형 옆 숫자 = 이 사이트의 실습형 42개 중 같은 유형의 문제 수입니다. 공식 출제 통계는 공개된 것을 찾지 못해 이 수를 기준으로 삼았습니다. · ◎ 재료와 수량이 명시됨 · ○ 일부는 직접 정해야 함<br>날짜는 입력한 기기의 브라우저에만 저장되며, 다른 기기에는 보이지 않습니다. 사진은 모두에게 보입니다.</p>
 
 <h2>📅 연습 일정표 (실제 진행 4회차)</h2>
-<p class="desc">문제마다 <b>+ 사진</b>을 눌러 최종 구조물 사진을 여러 장 넣을 수 있습니다. 위의 추가 문제에도 넣을 수 있고, 사진을 누르면 크게 보입니다.</p>
+<p class="desc">맨 오른쪽 <b>+ 사진</b>으로 최종 구조물 사진을 올리면 모두가 함께 볼 수 있습니다. 썸네일을 누르면 그 문제의 사진을 모두 넘겨 볼 수 있습니다.</p>
+<p class="desc" id="phMsg" role="status"></p>
 <div class="sched-wrap">
 <table id="done">
-<tr><th>회차</th><th>날짜</th><th>진행한 문제</th></tr>
+<tr><th>회차</th><th>날짜</th><th>진행한 문제</th><th>사진</th></tr>
 <tr><td class="nw" rowspan="2">1</td><td class="nw" rowspan="2">10월 04일</td><td><a href="103_handson_nailed_it.html">103. 못 박기 도전 (Nailed It)</a></td></tr>
 <tr><td><a href="95_handson_spaghetti_structure.html">95. 스파게티 구조물 (Spaghetti Structure)</a></td></tr>
 <tr><td class="nw" rowspan="3">2</td><td class="nw" rowspan="3">10월 18일</td><td><a href="104_handson_tall_and_wide.html">104. 높고 넓게 (Tall and Wide)</a></td></tr>
@@ -87,17 +85,13 @@ input[type=date]{font:inherit;font-size:16px;width:150px;box-sizing:border-box;p
 </table>
 </div>
 
-<div class="keep">
-<button type="button" class="btn" id="backup">사진·날짜 백업 파일 저장</button>
-<label class="btn">백업 불러오기<input type="file" id="restore" accept="application/json,.json"></label>
-<span id="keepMsg" role="status"></span>
-</div>
-<p class="legend">사진과 날짜는 인터넷에 올라가지 않고 이 기기의 브라우저에만 저장됩니다. 방문 기록을 지우거나 오래 접속하지 않으면 사라질 수 있으니, 사진을 넣은 뒤에는 백업 파일을 저장해 두세요. 다른 기기로 옮길 때도 백업 파일을 쓰면 됩니다.</p>
+<p class="legend">올린 사진은 이 주소를 아는 누구나 볼 수 있습니다. 얼굴이나 이름이 나오지 않게 구조물 위주로 올려 주세요. 삭제는 관리자만 할 수 있습니다.</p>
 
-<dialog id="viewer" aria-label="사진 크게 보기"><img alt=""><div class="keep">
-<button type="button" class="btn" data-a="close">닫기</button>
+<dialog id="viewer" aria-label="사진 크게 보기"><img alt=""><p></p>
+<button type="button" class="btn" data-a="prev">이전</button>
+<button type="button" class="btn" data-a="next">다음</button>
 <a class="btn" data-a="save">사진 저장</a>
-<button type="button" class="btn del" data-a="del">삭제</button></div></dialog>
+<button type="button" class="btn" data-a="close">닫기</button></dialog>
 
 <h2>Ⅰ. 실습형(Hands-On) 즉석 과제</h2>
 <ul>
@@ -183,98 +177,99 @@ document.querySelectorAll('#rec input[type=date]').forEach(function(el){
   });
 });
 
+/* 공용 사진 저장소: Firebase 프로젝트 ID를 넣으면 켜집니다. 보안 규칙은 firestore.rules */
+var PHOTO_PROJECT='';
 (function(){
-  var PRE='om-practice-date-', msg=document.getElementById('keepMsg'), viewer=document.getElementById('viewer'), cur=null, boxes={};
+  var host='https://firestore.googleapis.com';
+  var root='projects/'+PHOTO_PROJECT+'/databases/(default)/documents', api=host+'/v1/'+root;
+  var HEAD='data:image/jpeg;base64,', msg=document.getElementById('phMsg'), viewer=document.getElementById('viewer');
+  var cells={}, photos={}, cur=null;
   function say(t){msg.textContent=t}
-  var dbp=new Promise(function(ok,no){
-    var r=indexedDB.open('om-practice',1);
-    r.onupgradeneeded=function(){r.result.createObjectStore('photos',{keyPath:'id'})};
-    r.onsuccess=function(){ok(r.result)}; r.onerror=function(){no(r.error)};
-  });
-  function run(mode,fn){return dbp.then(function(db){return new Promise(function(ok,no){
-    var t=db.transaction('photos',mode), r=fn(t.objectStore('photos'));
-    t.oncomplete=function(){ok(r&&r.result)}; t.onerror=t.onabort=function(){no(t.error)};
-  })})}
-  function all(){return run('readonly',function(o){return o.getAll()})}
-  function shrink(file){return new Promise(function(ok,no){
+  function call(url,opt){return fetch(url,opt).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
+  function load(){
+    var list=[];
+    function page(tok){return call(api+'/photos?pageSize=300'+(tok?'&pageToken='+encodeURIComponent(tok):'')).then(function(d){
+      (d.documents||[]).forEach(function(x){
+        var f=x.fields; if(f.thumb.stringValue.indexOf(HEAD)!==0)return;
+        list.push({id:x.name.split('/').pop(),pid:f.pid.stringValue,at:f.at.timestampValue,thumb:f.thumb.stringValue});
+      });
+      if(d.nextPageToken)return page(d.nextPageToken);
+    })}
+    return page().then(function(){
+      list.sort(function(a,b){return Date.parse(b.at)-Date.parse(a.at)});
+      photos={}; list.forEach(function(p){(photos[p.pid]=photos[p.pid]||[]).push(p)});
+      Object.keys(cells).forEach(function(pid){
+        var td=cells[pid], old=td.querySelector('.th'), ps=photos[pid]; if(old)old.remove(); if(!ps)return;
+        var b=document.createElement('button'), i=document.createElement('img'), n=document.createElement('span');
+        b.type='button'; b.className='th'; i.src=ps[0].thumb; i.alt=pid+'번 구조물 사진'; n.textContent=ps.length+'장';
+        b.append(i,n); b.onclick=function(){show(pid,0);viewer.showModal()}; td.prepend(b);
+      });
+    });
+  }
+  function show(pid,k){
+    var ps=photos[pid], p=ps[k], img=viewer.querySelector('img'), cap=viewer.querySelector('p'), a=viewer.querySelector('[data-a=save]');
+    cur={pid:pid,k:k}; img.src=p.thumb; img.alt=pid+'번 구조물 사진 '+(k+1); a.removeAttribute('href');
+    var t=(k+1)+' / '+ps.length+' · '+new Date(p.at).toLocaleDateString('ko-KR')+' 올림';
+    cap.textContent=t+' · 불러오는 중…';
+    viewer.querySelector('[data-a=prev]').hidden=viewer.querySelector('[data-a=next]').hidden=ps.length<2;
+    (p.full?Promise.resolve(p.full):call(api+'/full/'+p.id).then(function(d){return p.full=d.fields.data.stringValue})).then(function(d){
+      if(cur.pid!==pid||cur.k!==k)return;
+      if(d.indexOf(HEAD)!==0)throw 0;
+      img.src=d; a.href=d; a.download='OM_'+pid+'_'+(k+1)+'.jpg'; cap.textContent=t;
+    }).catch(function(){if(cur.pid===pid&&cur.k===k)cap.textContent=t+' · 큰 사진을 불러오지 못했습니다.'});
+  }
+  viewer.onclick=function(e){
+    var act=e.target===viewer?'close':e.target.dataset.a;
+    if(act==='close')viewer.close();
+    if(act==='prev'||act==='next'){var n=photos[cur.pid].length; show(cur.pid,(cur.k+(act==='next'?1:n-1))%n)}
+  };
+  function jpeg(im,max,q){
+    var k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight)), c=document.createElement('canvas');
+    c.width=Math.max(1,Math.round(im.naturalWidth*k)); c.height=Math.max(1,Math.round(im.naturalHeight*k));
+    var x=c.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,c.width,c.height); x.drawImage(im,0,0,c.width,c.height);
+    return c.toDataURL('image/jpeg',q);
+  }
+  function read(file){return new Promise(function(ok,no){
     var u=URL.createObjectURL(file), im=new Image();
     im.onload=function(){
-      var k=Math.min(1,1600/Math.max(im.naturalWidth,im.naturalHeight)), c=document.createElement('canvas');
-      c.width=Math.max(1,Math.round(im.naturalWidth*k)); c.height=Math.max(1,Math.round(im.naturalHeight*k));
-      var x=c.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,c.width,c.height); x.drawImage(im,0,0,c.width,c.height);
-      URL.revokeObjectURL(u); ok(c.toDataURL('image/jpeg',.85));
+      var max=1600, full=jpeg(im,max,.8);
+      while(full.length>=880000){max*=.8;full=jpeg(im,max,.75)}
+      var r={full:full,thumb:jpeg(im,200,.7)}; URL.revokeObjectURL(u); ok(r);
     };
     im.onerror=function(){URL.revokeObjectURL(u);no(new Error('image'))};
     im.src=u;
   })}
-  function draw(){return all().then(function(list){
-    Object.keys(boxes).forEach(function(k){boxes[k].querySelectorAll('.th').forEach(function(e){e.remove()})});
-    list.sort(function(a,b){return a.at-b.at}).forEach(function(p){
-      var box=boxes[p.pid]; if(!box)return;
-      var n=box.querySelectorAll('.th').length+1, b=document.createElement('button'), i=document.createElement('img');
-      b.type='button'; b.className='th'; i.src=p.data; i.alt=p.pid+'번 구조물 사진 '+n; b.appendChild(i);
-      b.onclick=function(){
-        cur=p; var v=viewer.querySelector('img'); v.src=p.data; v.alt=i.alt;
-        var a=viewer.querySelector('[data-a=save]'); a.href=p.data; a.download='OM_'+p.pid+'_'+n+'.jpg'; viewer.showModal();
-      };
-      box.insertBefore(b,box.lastChild);
-    });
-  })}
+  function send(pid,r){
+    var id=Array.from(crypto.getRandomValues(new Uint8Array(12)),function(b){return b.toString(16).padStart(2,'0')}).join('');
+    return call(api+':commit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:[
+      {update:{name:root+'/full/'+id,fields:{data:{stringValue:r.full}}},currentDocument:{exists:false}},
+      {update:{name:root+'/photos/'+id,fields:{pid:{stringValue:pid},thumb:{stringValue:r.thumb}}},
+       updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}],currentDocument:{exists:false}}]})});
+  }
   function add(pid,files){
-    var bad=0, full=false, at=Date.now();
+    var ok=0,bad=0,fail=0;
     return files.reduce(function(q,f,i){return q.then(function(){
-      return shrink(f).then(function(d){
-        return run('readwrite',function(o){return o.put({id:at+'-'+i+'-'+Math.random().toString(36).slice(2),pid:pid,at:at+i,data:d})})
-          .catch(function(){full=true});
-      },function(){bad++});
-    })},Promise.resolve()).then(draw).then(function(){
-      if(full)alert('저장하지 못한 사진이 있습니다. 브라우저 저장 공간을 확인해 주세요.');
-      if(bad)alert('열 수 없는 사진 '+bad+'장은 넣지 못했습니다. JPG나 PNG로 바꿔 다시 시도해 주세요.');
-      if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
+      say('사진 올리는 중… ('+(i+1)+'/'+files.length+')');
+      return read(f).then(function(r){return send(pid,r).then(function(){ok++},function(){fail++})},function(){bad++});
+    })},Promise.resolve()).then(load).catch(function(){}).then(function(){
+      say(pid+'번에 사진 '+ok+'장을 올렸습니다.'+(fail?' '+fail+'장은 올리지 못했습니다. 잠시 뒤 다시 시도해 주세요.':'')+(bad?' '+bad+'장은 열 수 없는 형식입니다. JPG나 PNG로 바꿔 주세요.':''));
     });
   }
   document.querySelectorAll('#rec tr,#done tr').forEach(function(tr){
     var a=tr.querySelector('a'); if(!a)return;
-    var pid=String(parseInt(a.getAttribute('href'),10)), box=document.createElement('div');
-    box.className='photos'; box.innerHTML='<label class="btn">+ 사진<input type="file" accept="image/*" multiple></label>';
-    var inp=box.querySelector('input'); inp.setAttribute('aria-label',pid+'번 사진 추가');
+    var pid=String(parseInt(a.getAttribute('href'),10)), td=document.createElement('td');
+    td.className='ph'; td.innerHTML='<label class="btn">+ 사진<input type="file" accept="image/*" multiple></label>';
+    var inp=td.querySelector('input'); inp.setAttribute('aria-label',pid+'번 사진 추가');
+    if(!PHOTO_PROJECT){inp.disabled=true;td.firstChild.classList.add('off')}
     inp.onchange=function(){
-      var f=Array.from(inp.files); inp.value='';
-      add(pid,f).catch(function(){alert('이 브라우저에서는 사진을 저장할 수 없습니다.')});
+      var f=Array.from(inp.files); inp.value=''; if(!f.length)return;
+      inp.disabled=true; td.lastChild.classList.add('off');
+      add(pid,f).then(function(){inp.disabled=false;td.lastChild.classList.remove('off')});
     };
-    a.parentNode.appendChild(box); boxes[pid]=box;
+    tr.appendChild(td); cells[pid]=td;
   });
-  viewer.onclick=function(e){
-    var act=e.target===viewer?'close':e.target.dataset.a;
-    if(act==='close')viewer.close();
-    if(act==='del'&&confirm('이 사진을 삭제할까요?'))
-      run('readwrite',function(o){return o.delete(cur.id)}).then(function(){viewer.close();return draw()}).catch(function(){alert('삭제하지 못했습니다.')});
-  };
-  document.getElementById('backup').onclick=function(){
-    all().then(function(list){
-      var dates={};
-      document.querySelectorAll('#rec input[type=date]').forEach(function(e){if(e.value)dates[e.dataset.id]=e.value});
-      var a=document.createElement('a'), u=URL.createObjectURL(new Blob([JSON.stringify({app:'om-practice',dates:dates,photos:list})],{type:'application/json'}));
-      a.href=u; a.download='OM_연습기록_백업.json'; document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function(){URL.revokeObjectURL(u)},60000);
-      say('사진 '+list.length+'장과 날짜 '+Object.keys(dates).length+'개를 백업 파일로 만들었습니다.');
-    }).catch(function(){alert('백업 파일을 만들지 못했습니다.')});
-  };
-  document.getElementById('restore').onchange=function(e){
-    var f=e.target.files[0]; e.target.value=''; if(!f)return;
-    f.text().then(function(t){
-      var d=JSON.parse(t); if(d.app!=='om-practice'||!Array.isArray(d.photos))throw 0;
-      var ph=d.photos.filter(function(p){return p&&typeof p.id==='string'&&boxes[p.pid]&&/^data:image\/jpeg;base64,/.test(p.data)});
-      return run('readwrite',function(o){ph.forEach(function(p){o.put({id:p.id,pid:String(p.pid),at:Number(p.at)||0,data:p.data})})}).then(function(){
-        var dates=d.dates||{};
-        document.querySelectorAll('#rec input[type=date]').forEach(function(el){
-          if(dates[el.dataset.id]){el.value=dates[el.dataset.id];el.dispatchEvent(new Event('change'))}
-        });
-        return draw();
-      }).then(function(){say('백업에서 사진 '+ph.length+'장을 불러왔습니다.')});
-    }).catch(function(){alert('백업 파일을 불러오지 못했습니다.')});
-  };
-  draw().catch(function(){say('이 브라우저에서는 사진을 저장할 수 없습니다.')});
+  if(!PHOTO_PROJECT)say('사진 저장소가 아직 연결되지 않았습니다. 연결되면 사진을 올릴 수 있습니다.');
+  else load().catch(function(){say('사진을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.')});
 })();
 </script>
 </body></html>
