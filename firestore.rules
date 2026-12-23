@@ -23,6 +23,14 @@ service cloud.firestore {
         && existsAfter(/databases/$(database)/documents/photos/$(id));
       allow delete: if !existsAfter(/databases/$(database)/documents/photos/$(id));
     }
+    // 문제별 진행 날짜 (누구나 넣고 지울 수 있음)
+    match /dates/{pid} {
+      allow read, delete: if true;
+      allow create, update: if pid.matches('^[0-9]{1,3}$')
+        && request.resource.data.keys().hasOnly(['date'])
+        && request.resource.data.date is string
+        && request.resource.data.date.matches('^20[0-9]{2}-[0-9]{2}-[0-9]{2}$');
+    }
     // 문제별 대표 사진 지정 (누구나 변경 가능)
     match /covers/{pid} {
       allow read: if true;

@@ -55,16 +55,37 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 #rec td:nth-child(2){min-width:104px}
 #rec td.ph{width:80px}
 }
+#rec tr.grp td{color:#1b3a6b;font-weight:700;border-left:0;border-right:0}
+tr.grp small{margin-left:8px;font-size:12px;font-weight:400;color:#6b7484}
+#rec tr.done td{background:#f1f3f7;color:#667082}
+tr.done td a{color:#566a92}
+tr.done .btn{background:transparent;color:#667082;border-color:#d5dbe6}
+tr.done .th{opacity:.8}
+tr.done .day{background:transparent;color:#667082;font-weight:400;border-color:transparent}
+tr.done .day.on{border-color:#d5dbe6}
+#phMsg{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;box-sizing:border-box;width:max-content;max-width:calc(100vw - 32px);margin:0;padding:11px 16px;border-radius:10px;background:#1f2a44;color:#fff;font-size:14px;line-height:1.5;visibility:hidden;opacity:0;transition:opacity .2s}
+#phMsg.show{visibility:visible;opacity:1}
 </style></head>
 <body><div class="wrap">
 <h1>🦝 2027 세계 창의력 올림피아드 준비<br>즉석 과제(Spontaneous) 연습 자료 모음 (한국어)</h1>
 <p>총 64개 과제 · 실습형 42개 + 조합형 22개 (언어형 제외)</p>
 
-<h2>🛠 추가로 진행해 볼 제작형 문제 (16개)</h2>
-<p class="desc">아직 진행하지 않은 실습형 중 재료 목록이 있는 문제입니다. <b>자주 나온 유형 순 → 재료가 명확한 순</b>으로 정렬했습니다. 맨 앞 칸에 진행 날짜를 넣으면 자동 저장됩니다.</p>
+<h2>🛠 제작형 문제 연습표 (25개)</h2>
+<p class="desc">날짜를 넣으면 <b>진행 완료</b>로 올라가고, 지우면 예비 문제로 돌아갑니다. 문제 옆 <b>+ 사진</b>으로 최종 구조물 사진을 올리고, 썸네일을 누르면 모두 넘겨 볼 수 있습니다. 날짜와 사진은 모두에게 똑같이 보입니다.</p>
 <div class="sched-wrap">
 <table id="rec">
 <tr><th>진행 날짜</th><th>문제</th><th>사진</th><th>준비 재료</th><th>유형 (문제 수)</th></tr>
+<tr class="grp" id="gDone"><td colspan="5">진행 완료 <b></b><small>날짜순</small></td></tr>
+<tr class="done" data-date="2026-10-04"><td class="dt"><span class="day">26.10.04</span></td><td><a href="103_handson_nailed_it.html">103. 못 박기 도전 (Nailed It)</a></td><td>종이 2, 스파게티면 6, 마스킹테이프 5cm, 커피 캔 1, 당구공 1, 못</td><td class="nw">높이·무게 구조물 (9)</td></tr>
+<tr class="done" data-date="2026-10-04"><td class="dt"><span class="day">26.10.04</span></td><td><a href="95_handson_spaghetti_structure.html">95. 스파게티 구조물 (Spaghetti Structure)</a></td><td>스티로폼 1, 스파게티면, 라벨지, 종이컵 1, 구슬</td><td class="nw">높이·무게 구조물 (9)</td></tr>
+<tr class="done" data-date="2026-10-18"><td class="dt"><span class="day">26.10.18</span></td><td><a href="104_handson_tall_and_wide.html">104. 높고 넓게 (Tall and Wide)</a></td><td>마시멜로 한 봉지, 이쑤시개 한 상자</td><td class="nw">높이·무게 구조물 (9)</td></tr>
+<tr class="done" data-date="2026-10-18"><td class="dt"><span class="day">26.10.18</span></td><td><a href="05_handson_creative_bridge.html">5. 창의적인 다리 (Creative Bridge)</a></td><td>연필 3, 자 1, 종이클립 8, 고무줄 8, 실 4, 찰흙, 빨대 8, 이쑤시개 40 등 12종</td><td class="nw">다리 놓기 (7)</td></tr>
+<tr class="done" data-date="2026-10-18"><td class="dt"><span class="day">26.10.18</span></td><td><a href="91_handson_move_the_balls.html">91. 공을 옮겨라 (Move the Balls)</a></td><td>스푼 2, 고무밴드 3, 호일 1, 빨대 4, 파이프클리너 3, 철사 1, 빨래집게 2 등 9종</td><td class="nw">물체 옮기기 (10)</td></tr>
+<tr class="done" data-date="2026-11-08"><td class="dt"><span class="day">26.11.08</span></td><td><a href="105_handson_tissue_box_structure.html">105. 티슈 상자 구조물 (Tissue Box Structure)</a></td><td>티슈 상자 3, A4 6~8, 빨대 4, 종이클립 8, 테이프 30cm, 가위</td><td class="nw">높이·무게 구조물 (9)</td></tr>
+<tr class="done" data-date="2026-11-08"><td class="dt"><span class="day">26.11.08</span></td><td><a href="48_handson_raised_target.html">48. 높인 과녁 (Raised Target)</a></td><td>점수 컨테이너 20, 탁구공 20, X3 상자 1</td><td class="nw">던지기·발사 (6)</td></tr>
+<tr class="done" data-date="2026-11-29"><td class="dt"><span class="day">26.11.29</span></td><td><a href="66_handson_signal_shapes.html">66. 신호로 모양 쌓기 (Signal Shapes)</a></td><td>탁구채, 탁구공, 종, 연필 2, 컵, 종이접시, 책, 깃발 + 블록 30</td><td class="nw">신호 전달 (2)</td></tr>
+<tr class="done" data-date="2026-11-29"><td class="dt"><span class="day">26.11.29</span></td><td><a href="70_handson_drop_the_egg.html">70. 달걀을 떨어뜨려라 (Drop the Egg)</a></td><td>달걀 1, 안전핀 10, 티슈 1, 빨대 5, 고무밴드 2, 비닐모자 1, 종이컵 1 등 9종</td><td class="nw">기타</td></tr>
+<tr class="grp" id="gNext"><td colspan="5">예비 문제 <b></b><small>자주 나온 유형 순 → 재료가 명확한 순</small></td></tr>
 <tr><td class="dt"><span class="day"><span></span><input type="date" data-id="107" aria-label="107번 진행 날짜"></span></td><td><a href="107_handson_marble_free_square.html">107. 유리구슬 없는 사각형 (Marble-Free Square)</a></td><td>발사나무 막대 1, 밴드에이드 2, 종이클립 1, 유리구슬 6 (채점 기준은 팀이 정함)</td><td class="nw">물체 옮기기 (10)</td></tr>
 <tr><td class="dt"><span class="day"><span></span><input type="date" data-id="65" aria-label="65번 진행 날짜"></span></td><td><a href="65_handson_cleaning_up.html">65. 청소하기 (Cleaning Up)</a></td><td>자, 실 3, 호일, 플라스틱 막대 4, 종이클립 15, 고무줄 5, 점토 2 등 12종 + 물품 20개, 양동이 3</td><td class="nw">물체 옮기기 (10)</td></tr>
 <tr><td class="dt"><span class="day"><span></span><input type="date" data-id="40" aria-label="40번 진행 날짜"></span></td><td><a href="40_handson_sorting_it_out.html">40. 정리 정돈 (Sorting it Out)</a></td><td>끈 3, 자, 연필 4, 빨대 4, 국자 2, 집게 1 등 15종 / 분류할 물건 5종류의 수량은 직접 정해야 함</td><td class="nw">물체 옮기기 (10)</td></tr>
@@ -80,31 +101,14 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 <tr><td class="dt"><span class="day"><span></span><input type="date" data-id="99" aria-label="99번 진행 날짜"></span></td><td><a href="99_handson_stop_me_if_you_can.html">99. 할 수 있으면 멈춰요 (Stop Me If You Can)</a></td><td>주걱 1, 종이접시 2, 연필 4, 고무줄 8, 골프클럽 1, 종이컵 2 등 12종 / 공의 종류·개수는 없음</td><td class="nw">던지기·발사 (6)</td></tr>
 <tr><td class="dt"><span class="day"><span></span><input type="date" data-id="90" aria-label="90번 진행 날짜"></span></td><td><a href="90_handson_move_the_egg.html">90. 계란을 이동시켜라 (Move the Egg)</a></td><td>종이백 1, 둥근 의자 1, 수저 4, 빨대 20, A4 5, 고무줄 4, 라벨 10, 테이프, 마커, 가위 + 날달걀</td><td class="nw">굴리기·이동 장치 (5)</td></tr>
 <tr><td class="dt"><span class="day"><span></span><input type="date" data-id="106" aria-label="106번 진행 날짜"></span></td><td><a href="106_handson_a_maze_ing_problem.html">106. 미로 안내하기 (An A-Maze-ing Problem)</a></td><td>안대 1, 마스킹테이프, 바구니 1 / 미로에 놓을 물건 5~6개는 직접 골라야 함</td><td class="nw">신호 전달 (2)</td></tr>
-<tr><td class="dt"><span class="day"><span></span><input type="date" data-id="89" aria-label="89번 진행 날짜"></span></td><td><a href="89_handson_catch_the_mouse.html">89. 쥐를 잡아라 (Catch the Mouse)</a></td><td>종이가방 1, 종이접시 3, 종이클립 5, 라벨 4, 고무밴드 2, 종이컵 4, 파이프클리너 6, 100원 동전 6 + 장난감 쥐</td><td class="nw">기타 (1)</td></tr>
+<tr><td class="dt"><span class="day"><span></span><input type="date" data-id="89" aria-label="89번 진행 날짜"></span></td><td><a href="89_handson_catch_the_mouse.html">89. 쥐를 잡아라 (Catch the Mouse)</a></td><td>종이가방 1, 종이접시 3, 종이클립 5, 라벨 4, 고무밴드 2, 종이컵 4, 파이프클리너 6, 100원 동전 6 + 장난감 쥐</td><td class="nw">기타</td></tr>
 </table>
 </div>
-<p class="legend">유형 옆 숫자 = 이 사이트의 실습형 42개 중 같은 유형의 문제 수입니다. 공식 출제 통계는 공개된 것을 찾지 못해 이 수를 기준으로 삼았습니다.<br>날짜는 입력한 기기의 브라우저에만 저장되며, 다른 기기에는 보이지 않습니다. 사진은 모두에게 보입니다.</p>
-
-<h2>📅 연습 일정표 (실제 진행 4회차)</h2>
-<p class="desc">문제 옆 <b>+ 사진</b>으로 최종 구조물 사진을 올리면 모두가 함께 볼 수 있습니다. 썸네일을 누르면 그 문제의 사진을 모두 넘겨 볼 수 있습니다.</p>
-<p class="desc" id="phMsg" role="status"></p>
-<div class="sched-wrap">
-<table id="done">
-<tr><th>회차</th><th>날짜</th><th>진행한 문제</th><th>사진</th></tr>
-<tr><td class="nw" rowspan="2">1</td><td class="nw" rowspan="2">2026년<br>10월 04일</td><td><a href="103_handson_nailed_it.html">103. 못 박기 도전 (Nailed It)</a></td></tr>
-<tr><td><a href="95_handson_spaghetti_structure.html">95. 스파게티 구조물 (Spaghetti Structure)</a></td></tr>
-<tr><td class="nw" rowspan="3">2</td><td class="nw" rowspan="3">2026년<br>10월 18일</td><td><a href="104_handson_tall_and_wide.html">104. 높고 넓게 (Tall and Wide)</a></td></tr>
-<tr><td><a href="05_handson_creative_bridge.html">5. 창의적인 다리 (Creative Bridge)</a></td></tr>
-<tr><td><a href="91_handson_move_the_balls.html">91. 공을 옮겨라 (Move the Balls)</a></td></tr>
-<tr><td class="nw" rowspan="2">3</td><td class="nw" rowspan="2">2026년<br>11월 08일</td><td><a href="105_handson_tissue_box_structure.html">105. 티슈 상자 구조물 (Tissue Box Structure)</a></td></tr>
-<tr><td><a href="48_handson_raised_target.html">48. 높인 과녁 (Raised Target)</a></td></tr>
-<tr><td class="nw" rowspan="2">4</td><td class="nw" rowspan="2">2026년<br>11월 29일</td><td><a href="66_handson_signal_shapes.html">66. 신호로 모양 쌓기 (Signal Shapes)</a></td></tr>
-<tr><td><a href="70_handson_drop_the_egg.html">70. 달걀을 떨어뜨려라 (Drop the Egg)</a></td></tr>
-</table>
-</div>
+<p class="legend">유형 옆 숫자 = 이 사이트의 실습형 42개 중 같은 유형의 문제 수입니다. 공식 출제 통계는 공개된 것을 찾지 못해 이 수를 기준으로 삼았습니다.</p>
 
 <p class="legend">올린 사진은 이 주소를 아는 누구나 볼 수 있습니다. 얼굴이나 이름이 나오지 않게 구조물 위주로 올려 주세요. 썸네일을 누르면 누구나 대표 사진을 바꾸거나 사진을 삭제할 수 있고, 삭제한 사진은 되돌릴 수 없습니다.</p>
 
+<p id="phMsg" role="status"></p>
 <dialog id="notice" aria-labelledby="noticeT"><h2 id="noticeT">올린 사진은 전체 공개됩니다</h2>
 <p>누구나 볼 수 있으니 얼굴이나 이름이 나오지 않는 사진을 골라 주세요.</p>
 <button type="button" id="pick">사진 고르기</button>
@@ -195,22 +199,6 @@ td.ph{white-space:nowrap;text-align:center;width:96px}
 <p style="margin-top:30px;color:#98a1b3;font-size:12px">※ 언어형 과제는 이 목록에서 제외했습니다. 1~18번은 첨부하신 영문 PDF 연습 패킷을 직접 번역한 것이고, 19~32번은 이미 제공된 한국어 번역 문서(TC_KR_VR)를 보기 좋은 형식으로 정리한 것입니다. hwp 파일에서 언급된 세 문제(Merrily We Roll Along · Animal Games · Great Impressions)도 PDF 원문에 포함되어 있어 함께 번역했습니다. 33~50번은 새로 추가된 영문 PDF 연습 패킷(Estimated Time of Arrival, Feel It Out, Practice Packet 6·7·8, I Don't Wanna, Fire and Water, Raised Target, A Colorful Story, High Sphere)을 번역한 것이고, 51~64번은 2020~2022년 현장즉석과제 연습문제 한글 자료를 같은 형식으로 정리한 것입니다. 정리 과정에서 "그림 더하기(Add To It)"와 중복되는 문제 2건은 제외했습니다. 65~102번은 "연습문제/2/3" 폴더의 9~16주차 현장즉석과제 연습문제(hwp·docx 8개 파일, 총 39문제)를 번역한 것이며, 이 중 "Make-a-Face"는 이미 있는 "얼굴 만들기(Making Faces)"와 사실상 같은 문제라 제외했습니다. 103~106번은 초기 연습 일정표에서 재료가 명시되지 않았던 제작형 문제 4개(기념비적인 창조물·자신만의 모험 구조 선택·점수 정렬하기·공들의 침대)를 대체하기 위해, 재료가 구체적으로 명시된 문제를 해외(NEPA Odyssey of the Mind) 연습문제 아카이브에서 새로 골라 번역한 것입니다. 107~109번은 예비 문제로 정리해 둔 Marble-Free Square·Hoops·Bridge Building을 같은 아카이브에서 번역해 실제 페이지로 만든 것이며, 이 중 Marble-Free Square와 Hoops는 원문 자체에 채점 기준이 명시되어 있지 않아 안내 문구로 대신했습니다.</p>
 </div>
 <script>
-document.querySelectorAll('#rec input[type=date]').forEach(function(el){
-  var key='om-practice-date-'+el.dataset.id;
-  try{el.value=localStorage.getItem(key)||''}catch(e){}
-  function label(){
-    el.previousElementSibling.textContent=el.value?el.value.slice(2).replace(/-/g,'.'):'날짜';
-    el.parentNode.classList.toggle('on',!!el.value);
-  }
-  label();
-  el.addEventListener('click',function(){try{el.showPicker()}catch(e){}});
-  el.addEventListener('change',function(){
-    label();
-    try{el.value?localStorage.setItem(key,el.value):localStorage.removeItem(key)}
-    catch(e){alert('이 브라우저에서는 날짜를 저장할 수 없습니다.')}
-  });
-});
-
 /* 공용 사진 저장소: Firebase 프로젝트 ID를 넣으면 켜집니다. 보안 규칙은 firestore.rules */
 var PHOTO_PROJECT='lucky-vicky-bb02a';
 /* 미리 등록한 사진 (photos 폴더). 대표를 따로 지정하지 않으면 문제별 첫 사진이 썸네일 */
@@ -223,8 +211,11 @@ var FIXED=[
   var host='https://firestore.googleapis.com';
   var root='projects/'+PHOTO_PROJECT+'/databases/(default)/documents', api=host+'/v1/'+root;
   var HEAD='data:image/jpeg;base64,', msg=document.getElementById('phMsg'), viewer=document.getElementById('viewer');
-  var cells={}, photos={}, covers={}, cur=null;
-  function say(t){msg.textContent=t}
+  var cells={}, photos={}, covers={}, dates={}, cur=null, timer=0;
+  function say(t,keep){
+    clearTimeout(timer); msg.textContent=t; msg.classList.add('show');
+    if(!keep)timer=setTimeout(function(){msg.classList.remove('show')},6000);
+  }
   function call(url,opt){return fetch(url,opt).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
   function load(){
     var list=[];
@@ -238,11 +229,55 @@ var FIXED=[
     var cov=call(api+'/covers?pageSize=300').then(function(d){
       var c={}; (d.documents||[]).forEach(function(x){c[x.name.split('/').pop()]=x.fields.photo.stringValue}); covers=c;
     }).catch(function(){});
+    loadDates();
     return Promise.all([page(),cov]).then(function(){
       list.sort(function(a,b){return Date.parse(b.at)-Date.parse(a.at)});
       draw(list);
     });
   }
+  /* 진행 날짜: 처음 9개는 고정(data-date), 나머지는 모두가 함께 쓰는 저장소의 날짜 */
+  var rec=document.getElementById('rec'), gDone=document.getElementById('gDone'), gNext=document.getElementById('gNext');
+  var trs=Array.from(rec.querySelectorAll('tr')).filter(function(r){return r.querySelector('a')});
+  function day(r){var i=r.querySelector('input[type=date]'); return i?dates[i.dataset.id]||'':r.dataset.date}
+  function arrange(){
+    var on=trs.filter(day), off=trs.filter(function(r){return !day(r)}), body=gDone.parentNode;
+    on.sort(function(a,b){return day(a)<day(b)?-1:day(a)>day(b)?1:trs.indexOf(a)-trs.indexOf(b)});
+    on.forEach(function(r){body.insertBefore(r,gNext)}); off.forEach(function(r){body.appendChild(r)});
+    trs.forEach(function(r){
+      var d=day(r), i=r.querySelector('input[type=date]'); r.classList.toggle('done',!!d);
+      if(i){i.value=d; i.previousElementSibling.textContent=d?d.slice(2).replace(/-/g,'.'):'날짜'; i.parentNode.classList.toggle('on',!!d)}
+    });
+    gDone.querySelector('b').textContent=on.length+'개'; gNext.querySelector('b').textContent=off.length+'개';
+  }
+  function saveDate(pid,v){
+    var name=root+'/dates/'+pid;
+    return commit([v?{update:{name:name,fields:{date:{stringValue:v}}}}:{delete:name}]);
+  }
+  function loadDates(){
+    return call(api+'/dates?pageSize=300').then(function(d){
+      var m={}; (d.documents||[]).forEach(function(x){m[x.name.split('/').pop()]=x.fields.date.stringValue}); dates=m; arrange();
+      /* 예전에 이 기기에만 저장했던 날짜를 한 번 옮김 */
+      trs.forEach(function(r){
+        var i=r.querySelector('input[type=date]'); if(!i)return;
+        var id=i.dataset.id, k='om-practice-date-'+id, v=null; try{v=localStorage.getItem(k)}catch(e){}
+        if(!v)return;
+        (dates[id]?Promise.resolve():saveDate(id,v).then(function(){dates[id]=v;arrange()})).then(function(){localStorage.removeItem(k)}).catch(function(){});
+      });
+    }).catch(function(){});
+  }
+  trs.forEach(function(r){
+    var i=r.querySelector('input[type=date]'); if(!i)return;
+    i.addEventListener('click',function(){try{i.showPicker()}catch(e){}});
+    i.addEventListener('change',function(){
+      var id=i.dataset.id, v=i.value; if(v===(dates[id]||'')||(v&&!/^20\d\d-/.test(v)))return;
+      i.disabled=true;
+      saveDate(id,v).then(function(){
+        if(v)dates[id]=v; else delete dates[id];
+        arrange(); say(id+'번을 '+(v?'진행 완료로':'예비 문제로')+' 옮겼습니다.');
+      },function(){arrange(); say('날짜를 저장하지 못했습니다. 잠시 뒤 다시 시도해 주세요.')}).then(function(){i.disabled=false});
+    });
+  });
+  arrange();
   function draw(list){
       photos={}; FIXED.concat(list).forEach(function(p){(photos[p.pid]=photos[p.pid]||[]).push(p)});
       Object.keys(cells).forEach(function(pid){
@@ -314,7 +349,7 @@ var FIXED=[
   function add(pid,files){
     var ok=0,bad=0,fail=0;
     return files.reduce(function(q,f,i){return q.then(function(){
-      say('사진 올리는 중… ('+(i+1)+'/'+files.length+')');
+      say('사진 올리는 중… ('+(i+1)+'/'+files.length+')',true);
       return read(f).then(function(r){return send(pid,r).then(function(){ok++},function(){fail++})},function(){bad++});
     })},Promise.resolve()).then(load).catch(function(){}).then(function(){
       say(pid+'번에 사진 '+ok+'장을 올렸습니다.'+(fail?' '+fail+'장은 올리지 못했습니다. 잠시 뒤 다시 시도해 주세요.':'')+(bad?' '+bad+'장은 열 수 없는 형식입니다. JPG나 PNG로 바꿔 주세요.':''));
@@ -329,7 +364,7 @@ var FIXED=[
     var f=Array.from(files.files), t=target; files.value=''; if(!f.length)return;
     t.btn.disabled=true; add(t.pid,f).then(function(){t.btn.disabled=false});
   };
-  document.querySelectorAll('#rec tr,#done tr').forEach(function(tr){
+  trs.forEach(function(tr){
     var a=tr.querySelector('a'); if(!a)return;
     var pid=String(parseInt(a.getAttribute('href'),10)), td=document.createElement('td');
     td.className='ph'; td.innerHTML='<button type="button" class="btn">+ 사진</button>';
@@ -338,6 +373,7 @@ var FIXED=[
     a.parentNode.after(td); cells[pid]=td;
   });
   draw([]);
+  if(!PHOTO_PROJECT)trs.forEach(function(r){var i=r.querySelector('input'); if(i)i.disabled=true});
   if(!PHOTO_PROJECT)say('사진 저장소가 아직 연결되지 않았습니다. 연결되면 사진을 올릴 수 있습니다.');
   else load().catch(function(){say('사진을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.')});
 })();
